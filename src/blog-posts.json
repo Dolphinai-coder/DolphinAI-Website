@@ -11,6 +11,14 @@
     "hero": "",
     "content": [
       {
+        "type": "image",
+        "src": "/blog/spend-visibility-vs-traditional-purchasing-reports/1-purchasing-data-to-spend-overview.webp",
+        "alt": "Invoices, spreadsheets and purchase order documents, several flagged with warning icons, feeding through connecting lines into a spend overview dashboard showing total spend, active suppliers, average cost per PO and spend by category",
+        "caption": "Scattered purchasing records brought into a single spend overview. Illustrative figures.",
+        "width": 480,
+        "height": 268
+      },
+      {
         "type": "paragraph",
         "text": "Most organizations generate purchasing reports regularly. These reports provide information about transactions, suppliers, purchase orders, departments, and spending totals. However, having access to purchasing reports does not always mean an organization has complete visibility into its spending activity."
       },
@@ -108,6 +116,14 @@
         ]
       },
       {
+        "type": "image",
+        "src": "/blog/spend-visibility-vs-traditional-purchasing-reports/2-traditional-reports-vs-spend-visibility.webp",
+        "alt": "Side by side comparison: on the left, traditional purchasing reports as separate spreadsheets, supplier lists and disconnected charts; on the right, unified spend visibility showing connected suppliers, organized categories and consolidated spend in one view",
+        "caption": "The same purchasing information, before and after it is organized. Illustrative example.",
+        "width": 480,
+        "height": 268
+      },
+      {
         "type": "paragraph",
         "text": "Traditional reports remain important. Spend visibility builds on the information they contain by making purchasing data more structured and easier to analyze."
       },
@@ -150,6 +166,14 @@
         "text": "Improving spend visibility starts with making the underlying data more consistent and accessible."
       },
       {
+        "type": "image",
+        "src": "/blog/spend-visibility-vs-traditional-purchasing-reports/3-fragmented-purchasing-data.webp",
+        "alt": "Five separate sources — ERP system, Excel spreadsheet, supplier database, invoice records and purchasing transactions — each flowing along its own line into one spend overview dashboard",
+        "caption": "Purchasing data usually arrives from several systems at once, in different formats.",
+        "width": 480,
+        "height": 268
+      },
+      {
         "type": "heading",
         "text": "4. How Spend Classification Creates Better Structure"
       },
@@ -182,6 +206,14 @@
           "Identify transactions that remain unclassified.",
           "Maintain a more consistent foundation for reporting."
         ]
+      },
+      {
+        "type": "image",
+        "src": "/blog/spend-visibility-vs-traditional-purchasing-reports/4-ai-spend-classification-example.webp",
+        "alt": "Unclassified raw transaction lines such as laptop purchase, printer paper and toner and HVAC AC repair passing through an AI classification engine and emerging as a classified spend view with category and subcategory columns",
+        "caption": "Inconsistent transaction descriptions mapped to a consistent category structure. Illustrative example.",
+        "width": 480,
+        "height": 268
       },
       {
         "type": "paragraph",
@@ -344,6 +376,14 @@
       {
         "type": "paragraph",
         "text": "Starting with these steps can help organizations develop a more consistent approach to spend analysis and reporting."
+      },
+      {
+        "type": "image",
+        "src": "/blog/spend-visibility-vs-traditional-purchasing-reports/5-spend-visibility-six-step-framework.webp",
+        "alt": "A six-step workflow shown left to right: data collection, data consolidation, data cleaning, spend classification, supplier normalization, and spend analysis and reporting",
+        "caption": "The six steps described below. Each one depends on the quality of the step before it.",
+        "width": 480,
+        "height": 268
       },
       {
         "type": "heading",
