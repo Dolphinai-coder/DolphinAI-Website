@@ -1,12 +1,633 @@
 [
   {
+    "slug": "spend-analytics-metrics-supply-chain-teams",
+    "title": "Key Spend Analytics Metrics Every Supply Chain Team Should Track",
+    "category": "Spend Analytics",
+    "date": "2026-11-27",
+    "author": "Dolphin AI Team",
+    "readTime": "6 min read",
+    "featured": true,
+    "excerpt": "Discover the key spend analytics metrics supply chain teams can use to understand purchasing activity, review supplier data, monitor category-level spending, and improve reporting visibility.",
+    "hero": "",
+    "content": [
+      {
+        "type": "image",
+        "src": "/blog/spend-analytics-metrics-supply-chain-teams/1-spend-overview-from-scattered-records.webp",
+        "alt": "A desktop monitor showing a spend overview dashboard with total spend, supplier count, transaction count and classified share, surrounded by the invoices, purchase orders and spreadsheets the data came from",
+        "caption": "Purchasing records from across the organization, reported through one spend overview. Illustrative figures.",
+        "width": 480,
+        "height": 268
+      },
+      {
+        "type": "paragraph",
+        "text": "Supply chain teams manage purchasing activity across multiple suppliers, categories, departments, and business units. Every transaction adds information about what an organization purchases, where it purchases from, and how its spending is distributed."
+      },
+      {
+        "type": "paragraph",
+        "text": "However, collecting purchasing data is only one part of spend analysis. Teams also need consistent metrics to understand the information, monitor purchasing activity, and prepare meaningful reports."
+      },
+      {
+        "type": "paragraph",
+        "text": "Without a structured approach, organizations may rely on separate spreadsheets and manually prepared reports that make it difficult to compare information across departments or reporting periods."
+      },
+      {
+        "type": "paragraph",
+        "text": "Spend analytics metrics help address this challenge by providing a consistent way to review purchasing activity. They allow supply chain and finance teams to understand spending patterns, examine supplier information, and monitor the quality of their underlying data."
+      },
+      {
+        "type": "paragraph",
+        "text": "In this article, we explore eight important spend analytics metrics that every supply chain team should consider tracking."
+      },
+      {
+        "type": "heading",
+        "text": "Why Are Spend Analytics Metrics Important?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Spend analytics metrics provide a structured way to measure and review an organization's purchasing activity."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rather than looking at individual transactions in isolation, teams can use metrics to understand how purchasing information is distributed across categories, suppliers, departments, and time periods."
+      },
+      {
+        "type": "paragraph",
+        "text": "A consistent set of metrics can help organizations:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Understand overall purchasing activity.",
+          "Review spending distribution across categories.",
+          "Examine supplier-level purchasing information.",
+          "Compare purchasing activity between business units.",
+          "Monitor changes in spending patterns over time.",
+          "Evaluate the completeness and consistency of classified data.",
+          "Prepare more structured and comparable reports."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The right metrics depend on the organization's size, reporting requirements, data availability, and business structure."
+      },
+      {
+        "type": "image",
+        "src": "/blog/spend-analytics-metrics-supply-chain-teams/2-spend-analytics-metrics-overview.webp",
+        "alt": "A row of metric tiles — total spend, suppliers, transactions, purchase orders, invoices and classified share — above a spend trend chart, a spend by category donut and a ranked list of top suppliers by spend",
+        "caption": "The metrics described below, shown together. All figures are illustrative sample data.",
+        "width": 480,
+        "height": 268
+      },
+      {
+        "type": "heading",
+        "text": "1. Total Spend"
+      },
+      {
+        "type": "paragraph",
+        "text": "Total spend represents the combined value of purchasing transactions within a selected reporting period."
+      },
+      {
+        "type": "paragraph",
+        "text": "It is one of the most basic metrics in spend analytics because it provides an overall view of recorded purchasing activity."
+      },
+      {
+        "type": "paragraph",
+        "text": "Teams can review total spend by:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Month, quarter, or year.",
+          "Business unit or department.",
+          "Location or operating entity.",
+          "Supplier group.",
+          "Selected purchasing categories."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, a company may review its total recorded purchasing activity for the previous quarter and compare it with the preceding quarter."
+      },
+      {
+        "type": "paragraph",
+        "text": "This provides a high-level view of how purchasing activity has changed over time."
+      },
+      {
+        "type": "paragraph",
+        "text": "When calculating total spend, organizations should define which transaction types are included. Depending on the reporting purpose, they may need to account for credits, cancellations, taxes, currency conversions, or duplicate records."
+      },
+      {
+        "type": "heading",
+        "text": "2. Spend by Category"
+      },
+      {
+        "type": "paragraph",
+        "text": "Spend by category shows how purchasing activity is distributed across different types of goods and services."
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, an organization may classify purchasing transactions into categories such as:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Information technology.",
+          "Office supplies.",
+          "Logistics and transportation.",
+          "Professional services.",
+          "Facilities and maintenance.",
+          "Manufacturing materials."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Category-level reporting helps teams understand which types of purchases account for different portions of organizational spend."
+      },
+      {
+        "type": "paragraph",
+        "text": "It also allows organizations to compare category-level activity across departments, locations, and reporting periods."
+      },
+      {
+        "type": "paragraph",
+        "text": "A consistent classification structure is important for this metric. If similar transactions are assigned to different categories, the resulting reports may not accurately represent purchasing activity."
+      },
+      {
+        "type": "heading",
+        "text": "3. Spend by Supplier"
+      },
+      {
+        "type": "paragraph",
+        "text": "Supplier-level spend shows the purchasing value associated with individual suppliers during a selected period."
+      },
+      {
+        "type": "paragraph",
+        "text": "This metric helps teams understand how purchasing activity is distributed across their supplier base."
+      },
+      {
+        "type": "paragraph",
+        "text": "It can help answer questions such as:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Which suppliers account for the largest share of recorded purchasing activity?",
+          "How is purchasing activity distributed across different suppliers?",
+          "Which suppliers serve multiple business units?",
+          "How has purchasing activity with a particular supplier changed over time?"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Supplier-level analysis becomes more reliable when supplier records are consistent."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the same supplier appears under multiple names, purchasing activity may be divided across separate records. Supplier normalization helps identify potential matches so teams can validate and organize the information more consistently."
+      },
+      {
+        "type": "heading",
+        "text": "4. Supplier Count"
+      },
+      {
+        "type": "paragraph",
+        "text": "Supplier count measures the number of distinct suppliers represented in an organization's purchasing data during a selected period."
+      },
+      {
+        "type": "paragraph",
+        "text": "It provides a basic view of the size and structure of the supplier base reflected in the available records."
+      },
+      {
+        "type": "paragraph",
+        "text": "Teams may track supplier count by:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Business unit.",
+          "Location.",
+          "Purchasing category.",
+          "Reporting period.",
+          "Supplier type, where available."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, an organization may compare the number of suppliers recorded across different business units to understand how purchasing activity is distributed."
+      },
+      {
+        "type": "paragraph",
+        "text": "It is important to distinguish between unique supplier records and actual legal entities. Duplicate or inconsistent supplier names can make the recorded supplier count higher than the number of distinct suppliers."
+      },
+      {
+        "type": "paragraph",
+        "text": "Consistent supplier data is therefore important when interpreting this metric."
+      },
+      {
+        "type": "heading",
+        "text": "5. Classified Spend Coverage"
+      },
+      {
+        "type": "paragraph",
+        "text": "Classified spend coverage measures the proportion of purchasing data that has been assigned to a defined spend category."
+      },
+      {
+        "type": "paragraph",
+        "text": "It helps organizations understand how much of their purchasing information is organized within their classification structure."
+      },
+      {
+        "type": "paragraph",
+        "text": "A common calculation is:"
+      },
+      {
+        "type": "callout",
+        "text": "Classified Spend Coverage = Classified Spend Value ÷ Total Spend Value × 100"
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, if an organization has $1,000,000 in total recorded spend and $850,000 has been successfully classified, its classified spend coverage is 85%."
+      },
+      {
+        "type": "paragraph",
+        "text": "This metric helps teams understand the extent to which their purchasing data is categorized and available for structured analysis."
+      },
+      {
+        "type": "paragraph",
+        "text": "Organizations should define how they treat incomplete records, excluded transactions, and unclassified values so that the calculation remains consistent across reporting periods."
+      },
+      {
+        "type": "heading",
+        "text": "6. Unclassified Spend"
+      },
+      {
+        "type": "paragraph",
+        "text": "Unclassified spend represents purchasing transactions or transaction values that have not yet been assigned to a defined spend category."
+      },
+      {
+        "type": "paragraph",
+        "text": "Monitoring this metric helps teams understand where classification data may be incomplete."
+      },
+      {
+        "type": "paragraph",
+        "text": "Unclassified records can result from:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Missing transaction descriptions.",
+          "Unclear purchasing information.",
+          "New or unfamiliar product descriptions.",
+          "Inconsistent data formats.",
+          "Categories that are not yet included in the taxonomy."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Reviewing unclassified spend helps organizations identify areas where their purchasing data may need further attention."
+      },
+      {
+        "type": "paragraph",
+        "text": "AI-powered classification can recommend categories based on transaction descriptions and available information. However, uncertain or incomplete records may still require human review."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tracking classified and unclassified spend together provides a more useful picture of classification coverage."
+      },
+      {
+        "type": "image",
+        "src": "/blog/spend-analytics-metrics-supply-chain-teams/3-classified-vs-unclassified-spend.webp",
+        "alt": "A donut chart splitting total spend into 75.9 percent classified and 24.1 percent unclassified, beside two tables listing classified transactions marked as classified and unclassified transactions marked as pending",
+        "caption": "Classified and unclassified spend read together: the split, and the records behind it. Illustrative example.",
+        "width": 480,
+        "height": 268
+      },
+      {
+        "type": "heading",
+        "text": "7. Spend Trends Over Time"
+      },
+      {
+        "type": "paragraph",
+        "text": "Spend trends show how purchasing activity changes across different reporting periods."
+      },
+      {
+        "type": "paragraph",
+        "text": "Teams can review monthly, quarterly, or annual data to understand how recorded purchasing activity develops over time."
+      },
+      {
+        "type": "paragraph",
+        "text": "Useful trend views include:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Total spend by month.",
+          "Category-level spend trends.",
+          "Supplier-level purchasing trends.",
+          "Department-level comparisons.",
+          "Changes in purchasing activity across business units."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, a supply chain team may compare monthly purchasing activity in the logistics category to understand whether recorded spending has increased, decreased, or remained relatively stable."
+      },
+      {
+        "type": "paragraph",
+        "text": "Trend analysis should use consistent reporting periods and comparable data. Changes in transaction coverage, classification rules, or reporting methods can affect the interpretation of results."
+      },
+      {
+        "type": "heading",
+        "text": "8. Spend by Business Unit or Department"
+      },
+      {
+        "type": "paragraph",
+        "text": "Spend by business unit or department shows how purchasing activity is distributed across different parts of an organization."
+      },
+      {
+        "type": "paragraph",
+        "text": "This metric is particularly useful for companies operating across multiple locations, departments, or legal entities."
+      },
+      {
+        "type": "paragraph",
+        "text": "Teams can use it to review:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Purchasing activity by department.",
+          "Spend distribution across business units.",
+          "Category-level activity within each department.",
+          "Supplier usage across different locations.",
+          "Changes in departmental purchasing patterns."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, a company may compare technology-related purchasing across its finance, operations, and IT departments."
+      },
+      {
+        "type": "paragraph",
+        "text": "This provides a more structured view of how purchasing activity is distributed throughout the organization."
+      },
+      {
+        "type": "paragraph",
+        "text": "Consistent department and business unit identifiers are important to ensure that records are grouped and compared correctly."
+      },
+      {
+        "type": "image",
+        "src": "/blog/spend-analytics-metrics-supply-chain-teams/4-spend-by-category-and-business-unit.webp",
+        "alt": "Two charts side by side: a horizontal bar chart of spend by category led by IT equipment, and a stacked column chart comparing spend across the finance, operations, IT and marketing business units",
+        "caption": "The same spend seen by category and by business unit. Illustrative sample data.",
+        "width": 480,
+        "height": 268
+      },
+      {
+        "type": "heading",
+        "text": "Bringing Spend Analytics Metrics Together"
+      },
+      {
+        "type": "paragraph",
+        "text": "Individual metrics provide useful information, but their value increases when teams review them together."
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, total spend provides an overall view of purchasing activity, while category-level and supplier-level metrics show how that activity is distributed."
+      },
+      {
+        "type": "paragraph",
+        "text": "Classified spend coverage and unclassified spend provide additional context about the quality and completeness of the underlying data."
+      },
+      {
+        "type": "paragraph",
+        "text": "A spend analytics dashboard can bring these metrics together in one reporting environment."
+      },
+      {
+        "type": "paragraph",
+        "text": "A useful dashboard may include:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Total spend for the selected reporting period.",
+          "Spend distribution by category.",
+          "Top suppliers by recorded purchasing value.",
+          "Supplier count.",
+          "Classified and unclassified spend coverage.",
+          "Monthly or quarterly spend trends.",
+          "Department and business unit comparisons."
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/blog/spend-analytics-metrics-supply-chain-teams/5-spend-analytics-dashboard.webp",
+        "alt": "A full spend analytics dashboard on a monitor, combining metric tiles, a spend trend chart, a category donut, top suppliers by spend, key insights and a multi-year category spend table",
+        "caption": "A dashboard bringing the metrics into one view. All figures, suppliers and categories are fictional sample data.",
+        "width": 480,
+        "height": 330
+      },
+      {
+        "type": "paragraph",
+        "text": "This allows supply chain and finance teams to explore purchasing information from different perspectives without relying entirely on separate manually prepared reports."
+      },
+      {
+        "type": "heading",
+        "text": "How to Build a Consistent Spend Analytics Reporting Process"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tracking metrics is only effective when the underlying data and reporting methods are consistent."
+      },
+      {
+        "type": "paragraph",
+        "text": "Organizations can follow these steps to develop a more structured reporting process."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 1: Identify Reporting Requirements"
+      },
+      {
+        "type": "paragraph",
+        "text": "Determine which purchasing questions the organization needs to answer and which metrics are relevant to those requirements."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 2: Identify Data Sources"
+      },
+      {
+        "type": "paragraph",
+        "text": "Understand where purchasing information is stored, including ERP systems, accounting platforms, purchasing applications, and spreadsheets."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 3: Standardize Purchasing Data"
+      },
+      {
+        "type": "paragraph",
+        "text": "Review transaction descriptions, supplier names, department identifiers, and other fields that may be inconsistent across data sources."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 4: Establish a Spend Classification Taxonomy"
+      },
+      {
+        "type": "paragraph",
+        "text": "Define a consistent structure for organizing purchasing transactions into relevant categories."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 5: Define Metric Calculation Rules"
+      },
+      {
+        "type": "paragraph",
+        "text": "Document how each metric is calculated, including reporting periods, currency treatment, transaction exclusions, and data coverage."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 6: Build Reporting Dashboards"
+      },
+      {
+        "type": "paragraph",
+        "text": "Present the selected metrics through structured reports and dashboards that allow teams to explore purchasing activity."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 7: Review Data Consistency Regularly"
+      },
+      {
+        "type": "paragraph",
+        "text": "Monitor incomplete records, classification coverage, supplier information, and changes in reporting requirements."
+      },
+      {
+        "type": "paragraph",
+        "text": "Following a consistent process helps organizations maintain more reliable spend analytics and comparable reports over time."
+      },
+      {
+        "type": "heading",
+        "text": "How Dolphin AI Supports Spend Analytics Reporting"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dolphin AI is an AI-powered spend classification and supply chain analytics platform designed to help organizations gain better visibility into their purchasing data."
+      },
+      {
+        "type": "paragraph",
+        "text": "Organizations often manage purchasing information through ERP exports, disconnected systems, and spreadsheets. Dolphin AI helps organize this information so teams can understand purchasing activity through structured spend intelligence."
+      },
+      {
+        "type": "paragraph",
+        "text": "Its capabilities include:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**AI-powered spend classification:** Helps organize purchasing transactions into a structured taxonomy.",
+          "**Supplier normalization:** Helps identify inconsistent and potentially duplicate supplier records for review.",
+          "**Spend visibility:** Provides a clearer view of purchasing activity across categories and suppliers.",
+          "**Spend analytics:** Supports analysis of purchasing patterns across different business dimensions.",
+          "**Structured reporting:** Makes organized purchasing information easier to explore and understand."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "By helping structure fragmented purchasing data, Dolphin AI supports supply chain and finance teams in reviewing relevant spend metrics and developing a clearer picture of organizational purchasing activity."
+      },
+      {
+        "type": "paragraph",
+        "text": "The platform focuses on spend visibility and data organization. Teams remain responsible for interpreting the information and making business decisions."
+      },
+      {
+        "type": "paragraph",
+        "text": "**Want to see how Dolphin AI can help your team understand purchasing data more clearly?** [Book a demo](https://www.dolphinaipro.com/book-demo) to walk through these metrics with your own purchasing data."
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "subheading",
+        "text": "What are spend analytics metrics?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Spend analytics metrics are measurements used to understand and monitor an organization's purchasing activity. Common examples include total spend, spend by category, spend by supplier, classified spend coverage, and spending trends over time."
+      },
+      {
+        "type": "subheading",
+        "text": "Which spend analytics metrics should supply chain teams track?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Supply chain teams can start with total spend, category-level spend, supplier-level spend, supplier count, classified spend coverage, unclassified spend, spend trends, and spend by business unit or department."
+      },
+      {
+        "type": "subheading",
+        "text": "What is classified spend coverage?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Classified spend coverage measures the proportion of total recorded purchasing value that has been assigned to a defined spend category. It helps organizations understand how much of their purchasing data is organized for structured analysis."
+      },
+      {
+        "type": "subheading",
+        "text": "Why is supplier count important in spend analytics?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Supplier count provides an overview of the number of distinct supplier records represented in purchasing data. It helps teams understand the structure of their recorded supplier base, although duplicate supplier records should be considered when interpreting the metric."
+      },
+      {
+        "type": "subheading",
+        "text": "How does supplier normalization affect spend reporting?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Supplier normalization helps identify inconsistent supplier names and potential duplicate records. After validation, more consistent supplier information supports clearer supplier-level reporting and analysis."
+      },
+      {
+        "type": "subheading",
+        "text": "How often should organizations review spend analytics metrics?"
+      },
+      {
+        "type": "paragraph",
+        "text": "The appropriate reporting frequency depends on the organization's purchasing activity and reporting requirements. Some teams review key metrics monthly, while others may need weekly, quarterly, or annual reporting views."
+      },
+      {
+        "type": "subheading",
+        "text": "Can AI help track spend analytics metrics?"
+      },
+      {
+        "type": "paragraph",
+        "text": "AI can support the preparation, classification, and organization of purchasing information used in spend reporting. This helps teams work with more structured data, while human review remains important for validating records and interpreting results."
+      },
+      {
+        "type": "heading",
+        "text": "Final Thoughts"
+      },
+      {
+        "type": "paragraph",
+        "text": "Spend analytics metrics help supply chain and finance teams move beyond individual purchasing transactions and understand how spending activity is distributed across their organizations."
+      },
+      {
+        "type": "paragraph",
+        "text": "By monitoring total spend, category-level activity, supplier information, classification coverage, and trends over time, organizations can develop a more structured view of their purchasing data."
+      },
+      {
+        "type": "paragraph",
+        "text": "The foundation of reliable spend analytics is consistent and accessible information. AI-powered classification, supplier normalization, and structured reporting can help organizations build that foundation."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dolphin AI supports this approach by helping transform fragmented purchasing records into structured spend intelligence, giving teams better visibility into their supply chain purchasing activity."
+      }
+    ]
+  },
+  {
     "slug": "spend-visibility-vs-traditional-purchasing-reports",
     "title": "Spend Visibility vs. Traditional Purchasing Reports: What's the Difference?",
     "category": "Spend Analytics",
     "date": "2026-11-24",
     "author": "Dolphin AI Team",
     "readTime": "6 min read",
-    "featured": true,
+    "featured": false,
     "excerpt": "Understand the difference between traditional purchasing reports and spend visibility, and learn how spend classification, supplier normalization, and structured analytics help supply chain teams better understand purchasing activity.",
     "hero": "",
     "content": [
