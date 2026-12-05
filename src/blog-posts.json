@@ -1,12 +1,538 @@
 [
   {
+    "slug": "ai-supplier-spend-analysis-supply-chain",
+    "title": "How AI Helps Supply Chain Teams Analyze Supplier Spend",
+    "category": "Spend Analytics",
+    "date": "2026-12-01",
+    "author": "Dolphin AI Team",
+    "readTime": "7 min read",
+    "featured": true,
+    "excerpt": "Learn how AI-powered supplier spend analysis helps organizations organize supplier records, classify purchasing transactions, improve supplier visibility, and understand purchasing patterns across their supply chain.",
+    "hero": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Suppliers play an important role in every organization's supply chain. From raw materials and technology services to logistics and office supplies, businesses work with multiple suppliers to support their daily operations."
+      },
+      {
+        "type": "paragraph",
+        "text": "As purchasing activity grows, understanding how much an organization purchases from each supplier becomes increasingly important. However, supplier information is not always maintained in a consistent format."
+      },
+      {
+        "type": "paragraph",
+        "text": "The same supplier may appear under different names across ERP systems, invoices, spreadsheets, and purchasing platforms. Transaction descriptions may also vary, making it difficult to connect purchasing records and develop a complete view of supplier-related spending."
+      },
+      {
+        "type": "paragraph",
+        "text": "Traditional supplier spend analysis often requires teams to manually review records, identify possible duplicates, organize transactions, and prepare reports."
+      },
+      {
+        "type": "paragraph",
+        "text": "Artificial intelligence can support this process by helping organizations structure supplier information, classify purchasing transactions, and analyze supplier-level purchasing patterns."
+      },
+      {
+        "type": "paragraph",
+        "text": "In this article, we explore how AI helps supply chain teams improve supplier spend analysis and develop better visibility into their purchasing data."
+      },
+      {
+        "type": "heading",
+        "text": "1. Why Supplier Spend Analysis Is Challenging"
+      },
+      {
+        "type": "paragraph",
+        "text": "Supplier spend analysis involves reviewing purchasing information associated with individual suppliers to understand how purchasing activity is distributed across an organization's supplier base."
+      },
+      {
+        "type": "paragraph",
+        "text": "Although this sounds straightforward, the underlying data can be difficult to organize."
+      },
+      {
+        "type": "paragraph",
+        "text": "Organizations may encounter several challenges:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Inconsistent supplier names:** The same supplier may appear under different spellings, abbreviations, or formatting variations.",
+          "**Duplicate supplier records:** Multiple records may represent the same supplier or potentially related entities.",
+          "**Fragmented purchasing data:** Transactions may be stored across different ERP systems, spreadsheets, and business platforms.",
+          "**Inconsistent transaction descriptions:** Similar purchases may be recorded using different descriptions.",
+          "**Limited supplier-level reporting:** Purchasing information may need to be manually combined before teams can review supplier activity."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, a company may have several records for a technology supplier because different departments entered the supplier name differently."
+      },
+      {
+        "type": "paragraph",
+        "text": "When these records remain separate, purchasing activity may be distributed across multiple entries rather than appearing in one consistent supplier view."
+      },
+      {
+        "type": "paragraph",
+        "text": "This makes supplier-level reporting more difficult and can affect the interpretation of purchasing data."
+      },
+      {
+        "type": "heading",
+        "text": "2. How AI Helps Identify Inconsistent Supplier Records"
+      },
+      {
+        "type": "paragraph",
+        "text": "Supplier normalization is an important part of supplier spend analysis."
+      },
+      {
+        "type": "paragraph",
+        "text": "It involves reviewing inconsistent supplier names and identifying potential matches so that supplier information can be organized more consistently."
+      },
+      {
+        "type": "paragraph",
+        "text": "AI-assisted tools can analyze supplier names and available transaction information to flag records that may refer to the same supplier."
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, the following records may require review:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Global Technology Services Ltd.",
+          "Global Tech Services",
+          "GTS Limited",
+          "Global Technology Services"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These names may represent the same supplier, but similar names alone do not establish that they belong to the same legal entity."
+      },
+      {
+        "type": "paragraph",
+        "text": "AI can help identify potential matches based on available information, allowing teams to review and validate the records before making changes."
+      },
+      {
+        "type": "paragraph",
+        "text": "This process can help organizations:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Identify potential duplicate supplier records.",
+          "Review supplier name variations.",
+          "Improve consistency in supplier information.",
+          "Organize supplier-level purchasing data.",
+          "Support more reliable supplier reporting."
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/blog/ai-supplier-spend-analysis-supply-chain/1-supplier-record-normalization.webp",
+        "alt": "Three stages left to right: a supplier spreadsheet listing ABC Technologies Ltd, ABC Tech, A.B.C. Technologies and ABC Technology Services; an AI matching step that compares name variations and flags uncertain records; and a proposed standard record where three entries are marked likely match and one needs checking, followed by a human validation step",
+        "caption": "The AI proposes matches; a person confirms them. Illustrative names — similar names alone do not prove the same legal entity.",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "type": "paragraph",
+        "text": "Human validation remains important, especially when similar supplier names may represent different legal entities, subsidiaries, or business locations."
+      },
+      {
+        "type": "heading",
+        "text": "3. Connecting Purchasing Transactions to Supplier Information"
+      },
+      {
+        "type": "paragraph",
+        "text": "Supplier records alone do not provide a complete picture of supplier spend. Organizations also need to understand the purchasing transactions associated with each supplier."
+      },
+      {
+        "type": "paragraph",
+        "text": "This requires connecting supplier information with transaction records from different data sources."
+      },
+      {
+        "type": "paragraph",
+        "text": "AI-powered spend analytics can support this process by helping organize purchasing descriptions and classify transactions into relevant categories."
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, an organization may purchase technology equipment, maintenance services, and software subscriptions from different suppliers."
+      },
+      {
+        "type": "paragraph",
+        "text": "If these transactions are recorded inconsistently, reviewing them together may require extensive manual preparation."
+      },
+      {
+        "type": "paragraph",
+        "text": "A structured approach can help teams connect purchasing records with relevant supplier information and classification categories."
+      },
+      {
+        "type": "paragraph",
+        "text": "This makes it easier to review:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Purchasing activity associated with individual suppliers.",
+          "Categories of goods and services purchased.",
+          "Supplier-level spend across reporting periods.",
+          "Purchasing activity across departments and business units.",
+          "Transactions that require additional review."
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/blog/ai-supplier-spend-analysis-supply-chain/2-transactions-to-supplier-level-insight.webp",
+        "alt": "Raw transaction records with inconsistent supplier names passing through AI-powered spend classification and supplier record normalization, and emerging as structured supplier data that groups spend under ABC Technologies Ltd, FastBolt Supply Ltd and GreenPack Industries",
+        "caption": "Individual transactions rolled up to supplier level once records are classified and normalized. Illustrative example.",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "type": "paragraph",
+        "text": "Combining supplier normalization with spend classification creates a more structured foundation for supplier spend analysis."
+      },
+      {
+        "type": "heading",
+        "text": "4. Understanding Supplier Spending Patterns"
+      },
+      {
+        "type": "paragraph",
+        "text": "Once supplier records and purchasing transactions are organized, teams can explore supplier-related spending patterns in greater detail."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rather than reviewing separate transaction records, they can examine purchasing activity across different dimensions."
+      },
+      {
+        "type": "paragraph",
+        "text": "Useful supplier spend analysis views include:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Total recorded spend by supplier.",
+          "Supplier-level spend by category.",
+          "Supplier activity across business units.",
+          "Purchasing trends over different reporting periods.",
+          "Number of transactions associated with each supplier.",
+          "Distribution of purchasing activity across the supplier base."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, a supply chain team may want to understand which suppliers provide technology-related goods and services, how purchasing activity is distributed among them, or how supplier-related spending changes over time."
+      },
+      {
+        "type": "paragraph",
+        "text": "These views help teams understand the structure of their supplier base and review purchasing activity more consistently."
+      },
+      {
+        "type": "paragraph",
+        "text": "The purpose is to provide better visibility into supplier-related data, not to make automatic decisions about supplier selection or performance."
+      },
+      {
+        "type": "heading",
+        "text": "5. Improving Supplier Visibility Across Business Units"
+      },
+      {
+        "type": "paragraph",
+        "text": "Large and multi-entity organizations often manage purchasing activity across different departments, locations, and business units."
+      },
+      {
+        "type": "paragraph",
+        "text": "Each part of the organization may maintain its own supplier records and purchasing processes."
+      },
+      {
+        "type": "paragraph",
+        "text": "This can create challenges when management wants to review supplier information across the entire organization."
+      },
+      {
+        "type": "paragraph",
+        "text": "For example:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "One business unit may record a supplier using its full legal name.",
+          "Another may use an abbreviation.",
+          "A third may maintain a separate supplier entry.",
+          "Purchasing transactions may follow different category structures."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Without consistent data organization, comparing supplier activity across these business units can be difficult."
+      },
+      {
+        "type": "paragraph",
+        "text": "AI-powered spend analytics can support a more consistent approach by helping organize supplier records and purchasing transactions into a structured reporting environment."
+      },
+      {
+        "type": "paragraph",
+        "text": "This can help organizations review supplier information across:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Multiple departments.",
+          "Different operating locations.",
+          "Separate business units.",
+          "Various purchasing categories.",
+          "Different reporting periods."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Consistent supplier identifiers, validated records, and standardized classification structures remain important for meaningful comparisons."
+      },
+      {
+        "type": "image",
+        "src": "/blog/ai-supplier-spend-analysis-supply-chain/3-supplier-spend-dashboard.webp",
+        "alt": "A supplier spend analysis dashboard showing total supplier spend, number of suppliers, classified and unclassified spend, top suppliers by spend, a monthly supplier spend trend, category by supplier bars and a supplier transactions table",
+        "caption": "An illustrative dashboard. All figures, suppliers and categories are fictional sample data.",
+        "width": 480,
+        "height": 300
+      },
+      {
+        "type": "heading",
+        "text": "6. The Role of Human Review in AI-Powered Supplier Analysis"
+      },
+      {
+        "type": "paragraph",
+        "text": "AI can support supplier data organization and analysis, but it should not be treated as an automatic authority on supplier identity or business decisions."
+      },
+      {
+        "type": "paragraph",
+        "text": "Supplier names can be similar even when they belong to different legal entities. Transaction descriptions may also be incomplete or ambiguous."
+      },
+      {
+        "type": "paragraph",
+        "text": "For this reason, human review remains an important part of the process."
+      },
+      {
+        "type": "paragraph",
+        "text": "Teams should review:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Potential supplier matches before records are consolidated.",
+          "Unclear transaction descriptions before classification is finalized.",
+          "Incomplete or inconsistent supplier information.",
+          "Unusual records that may affect reporting accuracy.",
+          "Changes in classification or supplier data structures."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "AI can help identify patterns and recommend possible matches, while supply chain and finance professionals provide the context needed to validate information."
+      },
+      {
+        "type": "paragraph",
+        "text": "This combination helps organizations maintain more consistent purchasing data without removing human responsibility."
+      },
+      {
+        "type": "heading",
+        "text": "7. How to Improve Supplier Spend Analysis"
+      },
+      {
+        "type": "paragraph",
+        "text": "Organizations can develop a more structured supplier spend analysis process by focusing on data quality, classification consistency, and reporting requirements."
+      },
+      {
+        "type": "paragraph",
+        "text": "Here are seven practical steps:"
+      },
+      {
+        "type": "subheading",
+        "text": "Step 1: Collect Supplier and Purchasing Data"
+      },
+      {
+        "type": "paragraph",
+        "text": "Identify the systems and files containing supplier information and purchasing transactions. These may include ERP exports, invoices, accounting platforms, and spreadsheets."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 2: Review Supplier Records"
+      },
+      {
+        "type": "paragraph",
+        "text": "Check for variations in supplier names, duplicate entries, missing details, and inconsistent identifiers."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 3: Identify Potential Supplier Matches"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use available supplier information to identify records that may represent the same supplier. Validate potential matches before consolidating them."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 4: Standardize Transaction Descriptions"
+      },
+      {
+        "type": "paragraph",
+        "text": "Review purchasing descriptions and organize inconsistent records into a more consistent format where possible."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 5: Apply Spend Classification"
+      },
+      {
+        "type": "paragraph",
+        "text": "Assign purchasing transactions to a defined taxonomy so that supplier activity can be reviewed by category."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 6: Define Supplier Reporting Metrics"
+      },
+      {
+        "type": "paragraph",
+        "text": "Determine which supplier-level views are relevant, such as total recorded spend, transaction count, category distribution, and purchasing trends."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 7: Review Supplier Information Through Dashboards"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use structured reporting to explore supplier activity across departments, categories, business units, and reporting periods."
+      },
+      {
+        "type": "image",
+        "src": "/blog/ai-supplier-spend-analysis-supply-chain/4-supplier-spend-analysis-workflow.webp",
+        "alt": "A six-step workflow: collect purchasing data, consolidate supplier records, classify transactions, identify potential supplier matches, validate supplier records, and analyze supplier spending",
+        "caption": "The six steps described below. Each one depends on the quality of the step before it.",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "type": "paragraph",
+        "text": "Following these steps helps organizations build a more consistent foundation for reviewing supplier-related purchasing information."
+      },
+      {
+        "type": "heading",
+        "text": "How Dolphin AI Supports Supplier Spend Visibility"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dolphin AI is an AI-powered spend classification and supply chain analytics platform designed to help organizations organize purchasing data and improve spend visibility."
+      },
+      {
+        "type": "paragraph",
+        "text": "Supplier-related purchasing information is often fragmented across ERP exports, spreadsheets, and disconnected systems. Dolphin AI helps bring this information into a more structured view through capabilities such as:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**AI-powered spend classification:** Organizing purchasing transactions into a structured taxonomy.",
+          "**Supplier normalization:** Helping identify inconsistent and potentially duplicate supplier records for review.",
+          "**Supplier spend visibility:** Providing a clearer view of purchasing activity associated with suppliers.",
+          "**Spend analytics:** Supporting the analysis of purchasing patterns across categories and business units.",
+          "**Structured reporting:** Making organized purchasing information easier to explore and understand."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "By helping organize supplier records and purchasing transactions, Dolphin AI supports supply chain and finance teams in developing a clearer understanding of supplier-related spending activity."
+      },
+      {
+        "type": "paragraph",
+        "text": "The platform focuses on spend visibility and structured purchasing information. Teams remain responsible for validating supplier records, interpreting results, and making business decisions."
+      },
+      {
+        "type": "paragraph",
+        "text": "**Want to see how Dolphin AI can help organize supplier data and improve spend visibility?** [Book a demo](https://www.dolphinaipro.com/book-demo) to see supplier normalization and spend classification run on your own data."
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "subheading",
+        "text": "What is supplier spend analysis?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Supplier spend analysis is the process of reviewing purchasing transactions associated with individual suppliers. It helps organizations understand how purchasing activity is distributed across their supplier base, categories, and reporting periods."
+      },
+      {
+        "type": "subheading",
+        "text": "How does AI help with supplier spend analysis?"
+      },
+      {
+        "type": "paragraph",
+        "text": "AI can support supplier spend analysis by helping identify inconsistent supplier records, recommend potential matches, classify purchasing transactions, and organize information for reporting."
+      },
+      {
+        "type": "subheading",
+        "text": "What is supplier normalization?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Supplier normalization is the process of identifying and addressing inconsistent supplier records. It helps organizations review different supplier name variations and potential duplicates so supplier information can be organized more consistently."
+      },
+      {
+        "type": "subheading",
+        "text": "Why is supplier data consistency important?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Inconsistent supplier information can cause purchasing activity to appear across multiple records. This makes supplier-level reporting and comparisons more difficult. Consistent and validated supplier records provide a stronger foundation for analysis."
+      },
+      {
+        "type": "subheading",
+        "text": "Can AI automatically identify duplicate suppliers?"
+      },
+      {
+        "type": "paragraph",
+        "text": "AI can help flag potential duplicate supplier records based on available information. However, similar names do not always represent the same legal entity. Human review and validation are important before records are consolidated."
+      },
+      {
+        "type": "subheading",
+        "text": "What metrics are useful for supplier spend analysis?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Common metrics include total recorded spend by supplier, transaction count, supplier count, category-level supplier spend, supplier activity by business unit, and changes in purchasing patterns over time."
+      },
+      {
+        "type": "subheading",
+        "text": "Who benefits from supplier spend analytics?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Supply chain professionals, procurement and purchasing teams, finance departments, and business controllers can use supplier spend analytics to understand purchasing activity and review supplier-related information."
+      },
+      {
+        "type": "heading",
+        "text": "Final Thoughts"
+      },
+      {
+        "type": "paragraph",
+        "text": "Supplier spend analysis becomes difficult when supplier records are inconsistent and purchasing transactions are spread across disconnected systems."
+      },
+      {
+        "type": "paragraph",
+        "text": "AI-powered analytics can support a more structured approach by helping organizations identify potential supplier matches, classify purchasing transactions, and organize supplier-related information for reporting."
+      },
+      {
+        "type": "paragraph",
+        "text": "For supply chain and finance teams, better supplier visibility starts with consistent and accessible purchasing data."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dolphin AI supports this process by helping transform fragmented purchasing records into structured spend intelligence, making supplier-related purchasing activity easier to understand and analyze."
+      }
+    ]
+  },
+  {
     "slug": "spend-analytics-metrics-supply-chain-teams",
     "title": "Key Spend Analytics Metrics Every Supply Chain Team Should Track",
     "category": "Spend Analytics",
     "date": "2026-11-27",
     "author": "Dolphin AI Team",
     "readTime": "6 min read",
-    "featured": true,
+    "featured": false,
     "excerpt": "Discover the key spend analytics metrics supply chain teams can use to understand purchasing activity, review supplier data, monitor category-level spending, and improve reporting visibility.",
     "hero": "",
     "content": [
