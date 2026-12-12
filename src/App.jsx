@@ -14,6 +14,7 @@ import LoginPage from './LoginPage.jsx';
 import SignupPage from './SignupPage.jsx';
 import BookDemoPage from './BookDemoPage.jsx';
 import DemoVideoPage from './DemoVideoPage.jsx';
+import WatchPage from './WatchPage.jsx';
 import DashboardPage from './DashboardPage.jsx';
 import ContactPage from './ContactPage.jsx';
 import AssessmentPage from './AssessmentPage.jsx';
@@ -1027,6 +1028,8 @@ export default function App() {
       <Route path="/signup" element={<SignupPage />} />
       <Route path="/book-demo" element={<BookDemoPage />} />
       <Route path="/demo-video" element={<DemoVideoPage />} />
+      <Route path="/watch" element={<WatchPage />} />
+      <Route path="/video" element={<WatchPage />} />
       <Route path="/dashboard" element={<DashboardPage />} />
       <Route path="/privacy" element={<PrivacyPage />} />
       <Route path="/terms" element={<TermsPage />} />

@@ -3286,3 +3286,183 @@ h1, h2, h3, h4 { text-transform: capitalize; }
   .vid-after { flex-direction: column; gap: 10px; }
   .vid-after .btn { width: 100%; justify-content: center; }
 }
+
+/* ════════════════════════════════════
+   WATCH PAGE  (/watch — shareable video link)
+   ════════════════════════════════════ */
+.watch-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(ellipse at 75% -10%, rgba(224,104,32,0.30) 0%, transparent 60%),
+    radial-gradient(ellipse at 0% 110%, rgba(224,104,32,0.14) 0%, transparent 55%),
+    #0E0E0E;
+  color: #fff;
+}
+
+.watch-bar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 18px 28px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.watch-logo img { height: 30px; width: auto; display: block; }
+.watch-bar-cta {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 14px; font-weight: 600; color: rgba(255,255,255,0.78);
+  border: 1px solid rgba(255,255,255,0.18); border-radius: 999px;
+  padding: 8px 16px; transition: all 0.18s ease;
+}
+.watch-bar-cta:hover {
+  color: #fff; border-color: var(--copper); background: rgba(224,104,32,0.14);
+}
+
+.watch-main {
+  flex: 1;
+  width: min(940px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 44px 0 56px;
+  display: flex; flex-direction: column; align-items: center;
+  /* Sit the whole block in the middle of whatever height is left between the
+     header and the footer. "safe" keeps the top from being clipped on short
+     screens, where the content is taller than the space and must scroll. */
+  justify-content: center;
+  justify-content: safe center;
+}
+
+.watch-head { text-align: center; max-width: 660px; margin-bottom: 26px; }
+.watch-eyebrow {
+  display: inline-block; font-size: 12px; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--copper-lt); margin-bottom: 12px;
+}
+.watch-head h1 {
+  font-size: clamp(1.6rem, 3.6vw, 2.35rem); font-weight: 800;
+  margin: 0 0 12px; line-height: 1.18; color: #fff;
+}
+.watch-head p {
+  margin: 0; font-size: 1.02rem; line-height: 1.6;
+  color: rgba(255,255,255,0.62);
+}
+
+.watch-stage {
+  width: 100%;
+  /* Shrink the 16:9 frame on short screens so the heading, the video and the
+     buttons all fit without scrolling — otherwise "centred" would still leave
+     the bottom of the video below the fold. ~430px is the chrome around it. */
+  max-width: min(940px, max(560px, calc((100vh - 430px) * 16 / 9)));
+  max-width: min(940px, max(560px, calc((100svh - 430px) * 16 / 9)));
+  border-radius: 18px;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 30px 70px rgba(0,0,0,0.55), 0 0 0 1px rgba(255,255,255,0.08);
+}
+.watch-frame { position: relative; background: #000; line-height: 0; }
+.watch-video { width: 100%; height: auto; display: block; aspect-ratio: 16 / 9; }
+
+/* Fallback poster button when autoplay is refused */
+.watch-poster-btn {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  border: 0; padding: 0; margin: 0; cursor: pointer; background: transparent;
+  font: inherit; color: #fff;
+}
+.watch-scrim {
+  position: absolute; inset: 0;
+  background: linear-gradient(160deg, rgba(14,14,14,0.55) 0%, rgba(224,104,32,0.30) 100%);
+}
+.watch-play {
+  position: relative;
+  width: 78px; height: 78px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, var(--copper) 0%, #C05818 100%);
+  color: #fff; padding-left: 5px;
+  box-shadow: 0 10px 34px rgba(224,104,32,0.5);
+  transition: transform 0.2s ease;
+}
+.watch-poster-btn:hover .watch-play { transform: scale(1.07); }
+.watch-poster-text {
+  position: relative; margin-top: 16px;
+  font-size: 14.5px; font-weight: 600; color: rgba(255,255,255,0.92);
+}
+
+/* Sound control */
+.watch-sound {
+  position: absolute; top: 16px; right: 16px;
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 9px 16px; border-radius: 999px; cursor: pointer;
+  border: 1px solid rgba(255,255,255,0.22);
+  background: rgba(14,14,14,0.72);
+  backdrop-filter: blur(8px);
+  color: #fff; font: inherit; font-size: 13.5px; font-weight: 600;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.35);
+  transition: all 0.18s ease;
+  animation: watch-sound-in 0.35s ease both;
+}
+.watch-sound:hover { background: var(--copper); border-color: var(--copper); }
+.watch-sound-on { padding: 9px; opacity: 0.55; }
+.watch-sound-on:hover { opacity: 1; }
+@keyframes watch-sound-in {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* End card */
+.watch-end {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 4px; text-align: center; line-height: 1.4;
+  background: linear-gradient(150deg, rgba(14,14,14,0.94) 0%, rgba(40,20,10,0.94) 100%);
+  padding: 24px;
+}
+.watch-end-title { margin: 0; font-size: 1.35rem; font-weight: 800; color: #fff; }
+.watch-end-sub   { margin: 0 0 18px; font-size: 0.95rem; color: rgba(255,255,255,0.65); }
+.watch-end-actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+.watch-end .btn-outline-copper { color: #fff; border-color: rgba(255,255,255,0.35); background: transparent; }
+.watch-end .btn-outline-copper:hover { border-color: var(--copper); background: rgba(224,104,32,0.16); }
+.watch-replay {
+  margin-top: 18px; background: none; border: 0; cursor: pointer; font: inherit;
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 13px; color: rgba(255,255,255,0.5); text-decoration: underline;
+}
+.watch-replay:hover { color: #fff; }
+
+.watch-progress { height: 3px; background: rgba(255,255,255,0.1); }
+.watch-progress-fill {
+  height: 100%; background: linear-gradient(90deg, var(--copper), var(--copper-lt));
+  transition: width 0.25s linear;
+}
+
+.watch-actions {
+  display: flex; gap: 12px; flex-wrap: wrap; justify-content: center;
+  margin-top: 30px;
+}
+.watch-actions .btn-outline-copper { color: #fff; border-color: rgba(255,255,255,0.3); background: transparent; }
+.watch-actions .btn-outline-copper:hover { border-color: var(--copper); background: rgba(224,104,32,0.16); }
+.watch-note {
+  margin: 12px 0 0; font-size: 13px; color: rgba(255,255,255,0.42);
+}
+
+.watch-foot {
+  display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap;
+  padding: 22px 20px 30px;
+  font-size: 13px; color: rgba(255,255,255,0.38);
+  border-top: 1px solid rgba(255,255,255,0.07);
+}
+.watch-foot a:hover { color: var(--copper-lt); }
+
+@media (max-width: 640px) {
+  .watch-bar { padding: 14px 18px; }
+  .watch-logo img { height: 24px; }
+  .watch-bar-cta span { display: none; }
+  .watch-bar-cta { padding: 9px 11px; }
+  .watch-main { padding: 28px 0 40px; width: calc(100% - 28px); }
+  .watch-stage { border-radius: 12px; }
+  .watch-play { width: 62px; height: 62px; }
+  .watch-play svg { width: 24px; height: 24px; }
+  .watch-sound { top: 11px; right: 11px; padding: 8px 13px; font-size: 12.5px; }
+  .watch-actions { flex-direction: column; width: 100%; }
+  .watch-actions .btn { width: 100%; justify-content: center; }
+  .watch-end-actions { flex-direction: column; width: 100%; }
+  .watch-end-actions .btn { width: 100%; justify-content: center; }
+}

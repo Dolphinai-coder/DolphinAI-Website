@@ -21,6 +21,11 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://www.dolphinaipro.com/watch</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://www.dolphinaipro.com/book-demo</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
