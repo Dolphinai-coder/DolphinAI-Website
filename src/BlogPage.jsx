@@ -16,7 +16,7 @@ function formatDate(str) {
 
 export default function BlogPage() {
   useSEO({
-    title: 'Blog — Spend Intelligence Insights | Dolphin AI',
+    title: 'Blog: Spend Intelligence Insights | Dolphin AI',
     description: 'Expert insights on spend classification, supply chain analytics, supplier normalization, and AI-powered spend intelligence.',
   });
 

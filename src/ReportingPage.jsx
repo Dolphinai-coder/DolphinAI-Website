@@ -17,7 +17,7 @@ const TABS = [
     icon: <BarChart3 size={16} />,
     label: 'Spend Overview',
     headline: 'Total spend visibility across every dimension',
-    desc: 'See your full spend footprint — by year, location, business unit, and data source — in one live dashboard. Trend lines, category breakdowns, and top-supplier rankings update in real time.',
+    desc: 'See your full spend footprint by year, location, business unit, and data source, in one live dashboard. Trend lines, category breakdowns, and top-supplier rankings update in real time.',
     img: '/screenshots/dash-spend-overview.png',
     stats: [{ label: 'Transactions analysed', value: '100,000' }, { label: 'Total spend tracked', value: '$7.49B' }, { label: 'Classification rate', value: '75.9%' }],
   },
@@ -25,7 +25,7 @@ const TABS = [
     id: 'supplier-analysis',
     icon: <Users size={16} />,
     label: 'Supplier Analysis',
-    headline: 'Know every supplier — their spend, risk, and performance',
+    headline: 'Know every supplier: their spend, risk, and performance',
     desc: 'Pareto analysis, year-over-year supplier spend, risk distribution, and performance scoring in one view. Identify concentration risk before it becomes a problem.',
     img: '/screenshots/dash-reports.png',
     stats: [{ label: 'Suppliers tracked', value: '39' }, { label: 'High-risk suppliers', value: '8' }, { label: 'Avg performance score', value: '75.9%' }],
@@ -44,7 +44,7 @@ const TABS = [
     icon: <FileText size={16} />,
     label: 'Contract Analysis',
     headline: 'Stay ahead of renewals and compliance gaps',
-    desc: 'Active contracts, expiry alerts, compliance trend vs. target, and renewal risk — all surfaced automatically. Never miss a critical renewal again.',
+    desc: 'Active contracts, expiry alerts, compliance trend vs. target, and renewal risk, all surfaced automatically. Never miss a critical renewal again.',
     img: '/screenshots/dash-category-analysis.png',
     stats: [{ label: 'Active contracts', value: '8,142' }, { label: 'Expiring in 90 days', value: '542' }, { label: 'Compliance rate', value: '89.7%' }],
   },
@@ -62,7 +62,7 @@ const TABS = [
     icon: <Bell size={16} />,
     label: 'Alerts & Insights',
     headline: 'Proactive alerts before issues become crises',
-    desc: 'Critical spend anomalies, contract risks, duplicate invoices, and supplier risks — all surfaced with severity levels, dollar impact, and AI-generated action recommendations.',
+    desc: 'Critical spend anomalies, contract risks, duplicate invoices, and supplier risks, all surfaced with severity levels, dollar impact, and AI-generated action recommendations.',
     img: '/screenshots/dash-savings.png',
     stats: [{ label: 'Critical alerts', value: '17' }, { label: 'Spend anomalies', value: '36' }, { label: 'AI insights open', value: '24' }],
   },
@@ -71,14 +71,14 @@ const TABS = [
     icon: <BookOpen size={16} />,
     label: 'Reports',
     headline: 'Scheduled reports delivered automatically',
-    desc: 'Create, schedule, and share organization reports — weekly, monthly, or on demand. Export to PDF, Excel, or CSV. Every report your team needs, automated.',
+    desc: 'Create, schedule, and share organization reports weekly, monthly, or on demand. Export to PDF, Excel, or CSV. Every report your team needs, automated.',
     img: '/screenshots/dash-alerts.png',
     stats: [{ label: 'Reports in library', value: '128' }, { label: 'Scheduled deliveries', value: '34' }, { label: 'Ran last 30 days', value: '96' }],
   },
 ];
 
 export default function ReportingPage() {
-  useSEO({ title: 'Spend Reporting & Analytics — Dolphin AI', description: 'Interactive spend analytics: overview, supplier analysis, category breakdowns, and savings opportunities — all from your cleaned and classified supply chain data.' });
+  useSEO({ title: 'Spend Reporting & Analytics | Dolphin AI', description: 'Interactive spend analytics: overview, supplier analysis, category breakdowns, and savings opportunities, all from your cleaned and classified supply chain data.' });
   const [active, setActive]       = useState(0);
   const [animating, setAnimating] = useState(false);
   const [visible, setVisible]     = useState(false);
@@ -140,7 +140,7 @@ export default function ReportingPage() {
           <div className="container rpt-hero-inner">
             <div className="rpt-live-badge"><span className="rpt-live-dot" />Live dashboards</div>
             <h1>Every organization insight, live and in one place</h1>
-            <p>From spend trends to supplier risk, contract compliance to savings pipelines — Dolphin AI turns raw data into executive-ready dashboards that update automatically.</p>
+            <p>From spend trends to supplier risk, contract compliance to savings pipelines, Dolphin AI turns raw data into executive-ready dashboards that update automatically.</p>
             <div className="rpt-hero-pills">
               {['Real-time data', 'Zero manual preparation', 'Export to PDF & Excel', 'Scheduled delivery'].map(t => (
                 <span className="rpt-pill" key={t}><CheckCircle2 size={12} />{t}</span>
@@ -278,7 +278,7 @@ export default function ReportingPage() {
           <div className="container rpt-features-grid">
             {[
               { icon: <TrendingUp size={20} />, title: 'Always up to date', desc: 'Data refreshes automatically from every connected source. No manual exports, no stale reports.' },
-              { icon: <LayoutDashboard size={20} />, title: 'Role-based views', desc: 'Leadership, category managers, finance — each role gets the view they need without drowning in irrelevant data.' },
+              { icon: <LayoutDashboard size={20} />, title: 'Role-based views', desc: 'Leadership, category managers, finance: each role gets the view they need without drowning in irrelevant data.' },
               { icon: <Download size={20} />, title: 'One-click export', desc: 'Every dashboard and table exports to PDF, Excel, or CSV in seconds. Board-ready in minutes.' },
               { icon: <ShieldCheck size={20} />, title: 'Enterprise security', desc: 'All data processed within your security boundary. Role-based access control, SOC 2 Type II in preparation.' },
             ].map(f => (
@@ -295,7 +295,7 @@ export default function ReportingPage() {
         <section className="rpt-cta">
           <div className="container rpt-cta-inner">
             <h2>See these dashboards on your own data</h2>
-            <p>In a live demo we'll connect to your data and show you real results — not a generic demo.</p>
+            <p>In a live demo we'll connect to your data and show you real results, not a generic demo.</p>
             <div className="rpt-cta-btns">
               <Link to="/book-demo" className="btn btn-primary btn-lg">Book a Demo <ArrowRight size={15} /></Link>
               <Link to="/assessment" className="btn btn-primary btn-lg">Try the free ROI calculator <ArrowRight size={15} /></Link>

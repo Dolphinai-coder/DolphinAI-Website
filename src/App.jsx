@@ -72,7 +72,7 @@ const steps = [
   { num: '01', title: 'Import',    text: 'Import raw spend data from Excel, ERP, or any organization system.' },
   { num: '02', title: 'Normalize', text: 'Normalize supplier names and detect duplicates automatically.' },
   { num: '03', title: 'Classify',  text: 'Classify spend using your taxonomy, business rules, and AI suggestions.' },
-  { num: '04', title: 'Clear Visibility', text: 'Explore your clean spend data through interactive dashboards and slicers — no exports needed.' }
+  { num: '04', title: 'Clear Visibility', text: 'Explore your clean spend data through interactive dashboards and slicers. No exports needed.' }
 ];
 
 const FAQ_GROUPS = ['Overview', 'Data & Classification', 'Value & Savings', 'Rollout & Trust'];
@@ -138,7 +138,7 @@ const FAQS = [
     group: 'Rollout & Trust',
     q: 'How secure is our data with Dolphin AI?',
     a: ["Your data is encrypted in transit (TLS 1.2+) and at rest (AES-256), isolated per client, and never used to train models or shared with third parties. We sign a mutual NDA before any data changes hands and a DPA for every paid client.",
-         "We are currently preparing for a SOC 2 Type II examination. It is performed by an independent auditor and is not finished, so we do not claim it yet — but we will complete your vendor security questionnaire and share our control documentation today. Full detail is on our Security page.",
+         "We are currently preparing for a SOC 2 Type II examination. It is performed by an independent auditor and is not finished, so we do not claim it yet, but we will complete your vendor security questionnaire and share our control documentation today. Full detail is on our Security page.",
          "For enterprise implementations, we work with your technical team to align with your organization's security policies."],
   },
   {
@@ -174,7 +174,7 @@ function FaqSection() {
           <span className="eyebrow">FAQ</span>
           <h2 className="faq-title">Answers Before You Ask</h2>
           <p className="faq-sub">
-            The questions teams raise most often when they evaluate Dolphin AI — on data, classification,
+            The questions teams raise most often when they evaluate Dolphin AI: on data, classification,
             savings, security, and what rollout actually looks like.
           </p>
 
@@ -625,7 +625,7 @@ function HomePage() {
                       <img src="/logowebsite.png" alt="Dolphin AI" style={{ height: 44, objectFit: 'contain', mixBlendMode: 'darken' }} />
                     </div>
                     <h4 className="mega-overview-title">Spend Intelligence Platform</h4>
-                    <p className="mega-overview-copy">Clean, classify, and analyze your organization data from any source — in hours, not months.</p>
+                    <p className="mega-overview-copy">Clean, classify, and analyze your organization data from any source, in hours, not months.</p>
                     <a href="/product" className="mega-overview-link" onClick={() => setProductOpen(false)}>Explore platform <ArrowRight size={13} /></a>
                   </div>
 
@@ -746,7 +746,7 @@ function HomePage() {
             >
               <span className="eyebrow">Integrations & Solution</span>
               <h2>From raw data sources to <span className="intsol-accent">clean strategic insight</span></h2>
-              <p>Connect every spend source, normalize supplier data, and classify spend using your taxonomy — all in one intelligent layer.</p>
+              <p>Connect every spend source, normalize supplier data, and classify spend using your taxonomy, all in one intelligent layer.</p>
             </motion.div>
           </div>
 
@@ -843,7 +843,7 @@ function HomePage() {
               <span className="eyebrow">How it works</span>
               <h2>Turn complex spend data into savings.</h2>
               <div className="section-rule" />
-              <p>Dolphin AI gives teams a repeatable workflow — import, clean, classify, validate, and export.</p>
+              <p>Dolphin AI gives teams a repeatable workflow: import, clean, classify, validate, and export.</p>
             </div>
             <div className="steps-grid">
               {steps.map(s => (
@@ -874,7 +874,7 @@ function HomePage() {
                 painPoints: [
                   'Thousands of duplicate supplier records',
                   'No unified spend taxonomy across plants',
-                  'Monthly reporting takes 2–3 weeks to prepare',
+                  'Monthly reporting takes 2-3 weeks to prepare',
                 ],
               },
               {
@@ -943,7 +943,7 @@ function HomePage() {
             </div>
             <div className="trust-stats-grid">
               {[
-                { value: '95%+',   label: 'Classification accuracy',        sub: 'Across L1–L4 taxonomy levels' },
+                { value: '95%+',   label: 'Classification accuracy',        sub: 'Across L1-L4 taxonomy levels' },
                 { value: '80%',    label: 'Less time on data cleaning',      sub: 'Compared to manual Excel work' },
                 { value: '4×',     label: 'Faster category analysis',        sub: 'From raw data to insights' },
                 { value: '<24h',   label: 'Time to first results',           sub: 'From data upload to classified output' },

@@ -31,7 +31,7 @@ const REASONS = [
 ];
 
 const SPEND_RANGES = [
-  'Under $100M', '$100M – $500M', '$500M – $1B', '$1B – $5B', 'Over $5B',
+  'Under $100M', '$100M - $500M', '$500M - $1B', '$1B - $5B', 'Over $5B',
 ];
 
 const PERSONAL_DOMAINS = new Set([
@@ -47,7 +47,7 @@ function isPersonalEmail(email) {
 }
 
 export default function ContactPage() {
-  useSEO({ title: 'Contact Us — Dolphin AI', description: 'Get in touch with the Dolphin AI team. Talk to a spend intelligence expert about your supply chain data challenges.' });
+  useSEO({ title: 'Contact Us | Dolphin AI', description: 'Get in touch with the Dolphin AI team. Talk to a spend intelligence expert about your supply chain data challenges.' });
   const [form, setForm]         = useState({ name: '', company: '', email: '', spend: '', message: '' });
   const [submitted, setSubmitted] = useState(false);
   const [emailError, setEmailError] = useState('');
@@ -98,7 +98,7 @@ export default function ContactPage() {
           <div className="container contact-hero-inner">
             <span className="eyebrow">Contact us</span>
             <h1>Let's talk spend intelligence</h1>
-            <p>Whether you're evaluating Dolphin AI, already a customer, or just curious — we'd love to hear from you and help you get the most out of your spend data.</p>
+            <p>Whether you're evaluating Dolphin AI, already a customer, or just curious, we'd love to hear from you and help you get the most out of your spend data.</p>
           </div>
         </section>
 

@@ -46,8 +46,8 @@ export default function ExplainerVideo() {
           <h2>See what Dolphin AI actually does</h2>
           <div className="section-rule" />
           <p className="vid-sub">
-            From a dozen messy exports to one clean, classified view of your spend —
-            the whole idea in two minutes.
+            From a dozen messy exports to one clean, classified view of your spend.
+            The whole idea in two minutes.
           </p>
         </motion.div>
 
@@ -70,7 +70,7 @@ export default function ExplainerVideo() {
                   <source srcSet="/explainer-poster.webp" type="image/webp" />
                   <img
                     src="/explainer-poster.jpg"
-                    alt="Dolphin AI overview — your spend data lives in a dozen places"
+                    alt="Dolphin AI overview: your spend data lives in a dozen places"
                     width="1600" height="900" loading="lazy" decoding="async"
                   />
                 </picture>

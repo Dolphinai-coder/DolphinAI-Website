@@ -10,7 +10,7 @@ const PROFILES = [
   {
     id: 'manufacturing',
     label: 'Global Manufacturing Co.',
-    meta: '2022 — 2026 · 100,000 transactions · $7.49B total spend',
+    meta: '2022-2026 · 100,000 transactions · $7.49B total spend',
     kpis: [
       { label: 'TOTAL SPEND',      value: '$7.49B',  delta: '+29.7%', up: true  },
       { label: 'SUPPLIERS',        value: '39',       delta: '+39 new', up: true  },
@@ -57,17 +57,17 @@ const PROFILES = [
       { rank:10,name:'United Packaging Corp', spend:'$201.0M' },
     ],
     insights: [
-      { icon: '📊', text: '75.9% classified — strongest rate to date. Rule engine resolving 46% at high confidence.' },
+      { icon: '📊', text: '75.9% classified, the strongest rate to date. Rule engine resolving 46% at high confidence.' },
       { icon: '⚠️', text: 'Unclassified remains largest category at 24% of total spend ($1.83B).' },
-      { icon: '🚚', text: 'Logistics spend grew 29% vs prior year — review consolidation with top 3 carriers.' },
-      { icon: '🔴', text: '24.1% unclassified — primarily missing PO descriptions. 24,052 rows need attention.' },
+      { icon: '🚚', text: 'Logistics spend grew 29% vs prior year. Review consolidation with top 3 carriers.' },
+      { icon: '🔴', text: '24.1% unclassified, primarily missing PO descriptions. 24,052 rows need attention.' },
       { icon: '👥', text: 'Top 5 suppliers account for 16% of total spend. Concentration risk worth monitoring.' },
     ],
   },
   {
     id: 'retail',
     label: 'National Retail Group',
-    meta: '2023 — 2026 · 54,000 transactions · $1.2B total spend',
+    meta: '2023-2026 · 54,000 transactions · $1.2B total spend',
     kpis: [
       { label: 'TOTAL SPEND',      value: '$1.2B',   delta: '+14.2%', up: true  },
       { label: 'SUPPLIERS',        value: '212',      delta: '+18 new', up: true  },
@@ -112,17 +112,17 @@ const PROFILES = [
       { rank:10,name:'ProStore Fixtures',        spend:'$27.4M'  },
     ],
     insights: [
-      { icon: '✅', text: '88.4% classified — above industry benchmark. Only 5.5% unclassified spend remaining.' },
-      { icon: '📦', text: 'Merchandise & Goods at 38.5% — top 3 suppliers cover 62% of this category.' },
-      { icon: '🚚', text: 'Logistics costs up 18% YoY — consolidation opportunity estimated at $4.2M savings.' },
+      { icon: '✅', text: '88.4% classified, above industry benchmark. Only 5.5% unclassified spend remaining.' },
+      { icon: '📦', text: 'Merchandise & Goods at 38.5%. Top 3 suppliers cover 62% of this category.' },
+      { icon: '🚚', text: 'Logistics costs up 18% YoY. Consolidation opportunity estimated at $4.2M savings.' },
       { icon: '💡', text: 'IT & Software fragmented across 34 suppliers. Consolidation could save 15-20%.' },
-      { icon: '📈', text: 'Q4 spend spike consistent across all years — plan organization cycles accordingly.' },
+      { icon: '📈', text: 'Q4 spend spike consistent across all years. Plan organization cycles accordingly.' },
     ],
   },
   {
     id: 'logistics',
     label: 'Global Logistics Corp',
-    meta: '2022 — 2026 · 78,000 transactions · $3.1B total spend',
+    meta: '2022-2026 · 78,000 transactions · $3.1B total spend',
     kpis: [
       { label: 'TOTAL SPEND',      value: '$3.1B',   delta: '+21.4%', up: true  },
       { label: 'SUPPLIERS',        value: '156',      delta: '+22 new', up: true  },
@@ -167,11 +167,11 @@ const PROFILES = [
       { rank:10,name:'PackSeal Industries',     spend:'$68.4M'  },
     ],
     insights: [
-      { icon: '⛽', text: 'Fuel & Energy at 32.1% of total spend — hedging strategy could reduce exposure by $40M.' },
-      { icon: '🚛', text: 'Fleet maintenance costs up 24% — preventive maintenance program ROI estimated at 3.2×.' },
-      { icon: '✅', text: '82.1% classified — unclassified spend concentrated in ad-hoc contractor invoices.' },
+      { icon: '⛽', text: 'Fuel & Energy at 32.1% of total spend. Hedging strategy could reduce exposure by $40M.' },
+      { icon: '🚛', text: 'Fleet maintenance costs up 24%. Preventive maintenance program ROI estimated at 3.2×.' },
+      { icon: '✅', text: '82.1% classified. Unclassified spend is concentrated in ad-hoc contractor invoices.' },
       { icon: '📦', text: 'Warehousing fragmented across 18 providers. Consolidation to 5 would yield $12M savings.' },
-      { icon: '🔍', text: 'Top 3 suppliers represent 29% of spend — dual-source strategy recommended for resilience.' },
+      { icon: '🔍', text: 'Top 3 suppliers represent 29% of spend. Dual-source strategy recommended for resilience.' },
     ],
   },
 ];
@@ -268,7 +268,7 @@ export default function DashboardPage() {
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
                   <p style={{ margin: 0, fontSize: '11px', fontWeight: 700, color: 'var(--navy)', letterSpacing: '0.06em', textTransform: 'uppercase' }}>Spend Trend</p>
                   <span style={{ fontSize: '10px', color: 'var(--gray-400)', background: '#e2e8f0', padding: '2px 8px', borderRadius: '4px' }}>
-                    {trendKeys[0].replace('v','').replace(/(\d{4})/,'$1')} — {trendKeys[trendKeys.length-1].replace('v','')}
+                    {trendKeys[0].replace('v','').replace(/(\d{4})/,'$1')}-{trendKeys[trendKeys.length-1].replace('v','')}
                   </span>
                 </div>
                 <ResponsiveContainer width="100%" height={160}>

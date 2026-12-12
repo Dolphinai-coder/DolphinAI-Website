@@ -5,8 +5,8 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { ArrowRight, CheckCircle2, Calendar, Clock, Users } from 'lucide-react';
 
 const API_URL       = import.meta.env.VITE_API_URL || 'https://dolphinai-api-c2a8ezgdctakh9g0.centralus-01.azurewebsites.net';
-const COMPANY_SIZES = ['1–50', '51–200', '201–500', '501–2,000', '2,000–10,000', '10,000+'];
-const SPEND_RANGES  = ['Under $5M', '$5M–$25M', '$25M–$100M', '$100M–$500M', 'Over $500M'];
+const COMPANY_SIZES = ['1-50', '51-200', '201-500', '501-2,000', '2,000-10,000', '10,000+'];
+const SPEND_RANGES  = ['Under $5M', '$5M-$25M', '$25M-$100M', '$100M-$500M', 'Over $500M'];
 const ROLES         = [
   'Executive / Leadership',
   'Supply Chain',
@@ -30,7 +30,7 @@ function isPersonalEmail(email) {
 }
 
 export default function BookDemoPage() {
-  useSEO({ title: 'Book a Demo — See Dolphin AI in Action', description: 'Schedule a personalized demo of Dolphin AI spend intelligence. See how we classify spend, normalize suppliers, and surface savings in your supply chain data.' });
+  useSEO({ title: 'Book a Demo | See Dolphin AI in Action', description: 'Schedule a personalized demo of Dolphin AI spend intelligence. See how we classify spend, normalize suppliers, and surface savings in your supply chain data.' });
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const returnTo = searchParams.get('return');
@@ -102,7 +102,7 @@ export default function BookDemoPage() {
             <h1 className="demo-title">See Dolphin AI in action</h1>
             <p className="demo-sub">
               We'll show you how Dolphin AI cleans, normalizes, and classifies your
-              spend data — and estimate the savings potential for your specific data.
+              spend data, and estimate the savings potential for your specific data.
             </p>
 
             <div className="demo-perks">
@@ -121,7 +121,7 @@ export default function BookDemoPage() {
 
             <div className="demo-quote">
               <p>"Dolphin AI cut our data cleaning time by 80% and gave us confidence in our spend reports for the first time."</p>
-              <span>— Head of Supply Chain, $2B manufacturing group</span>
+              <span>Head of Supply Chain, $2B manufacturing group</span>
             </div>
           </div>
 

@@ -10,7 +10,7 @@ const VALUES = [
   },
   {
     title: 'Built for practitioners',
-    text: 'We build for the people who actually work with spend data — category managers, finance analysts, and organization leads — not just executives.',
+    text: 'We build for the people who actually work with spend data: category managers, finance analysts, and organization leads, not just executives.',
   },
   {
     title: 'Transparent by design',
@@ -59,7 +59,7 @@ export default function AboutPage() {
                 And after all that effort, the data still wasn't trustworthy enough for confident strategic decisions.
               </p>
               <p style={{ marginTop: '1rem' }}>
-                Dolphin AI was founded to automate exactly that work — giving organization and finance teams
+                Dolphin AI was founded to automate exactly that work, giving organization and finance teams
                 clean, classified, normalized spend data from day one, so they can spend their time on strategy
                 instead of spreadsheets.
               </p>
@@ -112,7 +112,7 @@ export default function AboutPage() {
               enterprise organization, AI engineering, and financial data systems.
             </p>
             <p className="about-team-sub">
-              Our founders have worked directly inside the organization and finance functions of large organizations —
+              Our founders have worked directly inside the organization and finance functions of large organizations,
               building reports manually, wrestling with ERP exports, and spending weeks cleaning data before any
               analysis could begin. That lived frustration is exactly what Dolphin AI was built to solve.
             </p>

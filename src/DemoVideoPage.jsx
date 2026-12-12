@@ -49,7 +49,7 @@ export default function DemoVideoPage() {
             See Dolphin AI in action
           </h1>
           <p style={{ color: 'var(--gray-600)', fontSize: '1.05rem', margin: 0 }}>
-            Watch how we classify your spend data instantly — then try it yourself.
+            Watch how we classify your spend data instantly, then try it yourself.
           </p>
         </div>
 
@@ -125,7 +125,7 @@ export default function DemoVideoPage() {
             Start classifying <ArrowRight size={17} />
           </button>
           <p style={{ margin: 0, color: 'var(--gray-400)', fontSize: '0.82rem' }}>
-            Try the live classifier — no account needed.
+            Try the live classifier. No account needed.
           </p>
         </div>
 

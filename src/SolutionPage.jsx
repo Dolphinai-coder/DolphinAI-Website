@@ -28,7 +28,7 @@ const OUTPUTS = [
   { icon: <Users size={16}/>,     name: 'Supplier Analysis' },
   { icon: <Layers3 size={16}/>,   name: 'Category Reports' },
   { icon: <Bell size={16}/>,      name: 'Savings Alerts' },
-  { icon: <Download size={16}/>,  name: 'Export — PDF / Excel / API' },
+  { icon: <Download size={16}/>,  name: 'Export: PDF / Excel / API' },
 ];
 
 const STAGE_DETAIL = [
@@ -45,17 +45,17 @@ const STAGE_DETAIL = [
   {
     n: 3, color: '#0369a1', bg: '#e0f2fe',
     title: 'Classify to L4',
-    desc: 'Every transaction is mapped to your taxonomy — UNSPSC, custom, or hybrid — down to Level 4. The model is trained on hundreds of millions of spend records and fine-tuned on your industry.',
+    desc: 'Every transaction is mapped to your taxonomy (UNSPSC, custom, or hybrid) down to Level 4. The model is trained on hundreds of millions of spend records and fine-tuned on your industry.',
   },
   {
     n: 4, color: '#16a34a', bg: '#f0fdf4',
     title: 'Enrich blank fields',
-    desc: 'Missing country? Risk tier? Contract status? Cost centre? The enrichment layer fills gaps using supplier databases, public registries, and your own master data — logged for every field changed.',
+    desc: 'Missing country? Risk tier? Contract status? Cost centre? The enrichment layer fills gaps using supplier databases, public registries, and your own master data, logged for every field changed.',
   },
   {
     n: 5, color: '#ca8a04', bg: '#fefce8',
     title: 'Human review queue',
-    desc: 'Nothing is silently accepted. Rows below a confidence threshold go to a review queue — your analyst or ours. Every change has a reason code. Full audit trail exported at any time.',
+    desc: 'Nothing is silently accepted. Rows below a confidence threshold go to a review queue, your analyst or ours. Every change has a reason code. Full audit trail exported at any time.',
   },
   {
     n: 6, color: '#C05818', bg: '#fff8f2',
@@ -75,7 +75,7 @@ function Arrow() {
 }
 
 export default function SolutionPage() {
-  useSEO({ title: 'How It Works — Dolphin AI Spend Intelligence Platform', description: 'See how Dolphin AI ingests, deduplicates, classifies, enriches, and publishes your spend data. From raw ERP exports to actionable supply chain analytics in 14–30 days.' });
+  useSEO({ title: 'How It Works | Dolphin AI Spend Intelligence Platform', description: 'See how Dolphin AI ingests, deduplicates, classifies, enriches, and publishes your spend data. From raw ERP exports to actionable supply chain analytics in 14 to 30 days.' });
   return (
     <div className="site">
       <Navbar />
@@ -88,7 +88,7 @@ export default function SolutionPage() {
               Platform overview
             </span>
             <h1 style={{ fontSize: 'clamp(28px,5vw,54px)', fontWeight: 900, lineHeight: 1.08, marginBottom: 18 }}>
-              From raw spend data to live intelligence — one connected platform
+              From raw spend data to live intelligence: one connected platform
             </h1>
             <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: 16, maxWidth: 500, margin: '0 auto 36px', lineHeight: 1.75 }}>
               Dolphin AI connects to every system you use, runs your data through an AI pipeline, and delivers clean dashboards your whole team can trust.
@@ -184,8 +184,8 @@ export default function SolutionPage() {
             {/* Key metrics strip */}
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', gap: 0, marginTop: 28, border: '1.5px solid #e5ddd6', borderRadius: 12, overflow: 'hidden', background: '#fff' }}>
               {[
-                { v: '14–30', u: 'days to go live',         sub: 'From data handover' },
-                { v: '95%+', u: 'classification accuracy',  sub: 'Across L1–L4' },
+                { v: '14-30', u: 'days to go live',         sub: 'From data handover' },
+                { v: '95%+', u: 'classification accuracy',  sub: 'Across L1-L4' },
                 { v: '87%',  u: 'issues auto-resolved',     sub: 'Without human input' },
                 { v: '0',    u: 'IT projects required',     sub: 'We connect to what you have' },
               ].map((m, i) => (
@@ -239,7 +239,7 @@ export default function SolutionPage() {
               See the full pipeline on your data
             </h2>
             <p style={{ color: '#6b7280', fontSize: 16, marginBottom: 36, lineHeight: 1.7 }}>
-              In a 30-minute demo we run a sample of your actual spend through the pipeline and show you the output live — real suppliers, real categories, real dashboards.
+              In a 30-minute demo we run a sample of your actual spend through the pipeline and show you the output live: real suppliers, real categories, real dashboards.
             </p>
             <div style={{ display: 'flex', gap: 14, justifyContent: 'center', flexWrap: 'wrap' }}>
               <Link to="/book-demo" className="btn btn-primary btn-lg">

@@ -7,10 +7,10 @@ import { ArrowRight, ArrowLeft, CheckCircle2, Clock, TrendingUp, Database, Layer
 const STEPS = ['Data Profile', 'Data Quality', 'Your Goals', 'Your Estimate'];
 
 const TIER_SCENARIOS = [
-  { label: 'Starter',    color: '#E06820', bg: '#fff8f2', border: '#fde0c4', spend: 'Under $100M',   timeline: '7–14 days',  cleanup: '10–20%', duplicates: '5–15%',  accuracy: '95%+' },
-  { label: 'Growth',     color: '#C05818', bg: '#fff3eb', border: '#fcd9bc', spend: '$100M–$500M',  timeline: '2–4 weeks',  cleanup: '20–40%', duplicates: '15–30%', accuracy: '95%+' },
-  { label: 'Enterprise', color: '#1B2A4A', bg: '#f0f3f8', border: '#c8d4e8', spend: '$500M–$2B',    timeline: '4–8 weeks',  cleanup: '35–55%', duplicates: '25–40%', accuracy: '95%+' },
-  { label: 'Global',     color: '#111111', bg: '#f5f5f5', border: '#d0d0d0', spend: 'Over $2B',     timeline: '8–16 weeks', cleanup: '45–65%', duplicates: '30–50%', accuracy: '95%+' },
+  { label: 'Starter',    color: '#E06820', bg: '#fff8f2', border: '#fde0c4', spend: 'Under $100M',   timeline: '7-14 days',  cleanup: '10-20%', duplicates: '5-15%',  accuracy: '95%+' },
+  { label: 'Growth',     color: '#C05818', bg: '#fff3eb', border: '#fcd9bc', spend: '$100M-$500M',  timeline: '2-4 weeks',  cleanup: '20-40%', duplicates: '15-30%', accuracy: '95%+' },
+  { label: 'Enterprise', color: '#1B2A4A', bg: '#f0f3f8', border: '#c8d4e8', spend: '$500M-$2B',    timeline: '4-8 weeks',  cleanup: '35-55%', duplicates: '25-40%', accuracy: '95%+' },
+  { label: 'Global',     color: '#111111', bg: '#f5f5f5', border: '#d0d0d0', spend: 'Over $2B',     timeline: '8-16 weeks', cleanup: '45-65%', duplicates: '30-50%', accuracy: '95%+' },
 ];
 
 function matchTier(spendValue) {
@@ -22,37 +22,37 @@ function matchTier(spendValue) {
 
 const SPEND_OPTIONS = [
   { label: 'Under $50M',      value: 40,   key: 'a' },
-  { label: '$50M – $200M',    value: 125,  key: 'b' },
-  { label: '$200M – $500M',   value: 350,  key: 'c' },
-  { label: '$500M – $1B',     value: 750,  key: 'd' },
+  { label: '$50M - $200M',    value: 125,  key: 'b' },
+  { label: '$200M - $500M',   value: 350,  key: 'c' },
+  { label: '$500M - $1B',     value: 750,  key: 'd' },
   { label: 'Over $1B',        value: 1500, key: 'e' },
 ];
 
 const SOURCE_OPTIONS = [
   { label: '1 system',    value: 1,  desc: 'Single ERP or source file' },
-  { label: '2 – 3',       value: 2,  desc: 'e.g. SAP + Excel exports' },
-  { label: '4 – 6',       value: 5,  desc: 'Multi-ERP environment' },
+  { label: '2 - 3',       value: 2,  desc: 'e.g. SAP + Excel exports' },
+  { label: '4 - 6',       value: 5,  desc: 'Multi-ERP environment' },
   { label: '7 or more',   value: 8,  desc: 'Complex data landscape' },
 ];
 
 const VOLUME_OPTIONS = [
   { label: 'Under 10K',     value: 8,   key: 'a' },
-  { label: '10K – 50K',     value: 30,  key: 'b' },
-  { label: '50K – 200K',    value: 125, key: 'c' },
+  { label: '10K - 50K',     value: 30,  key: 'b' },
+  { label: '50K - 200K',    value: 125, key: 'c' },
   { label: 'Over 200K',     value: 350, key: 'd' },
 ];
 
 const SUPPLIER_OPTIONS = [
   { label: 'Under 500',       value: 300,   key: 'a' },
-  { label: '500 – 2,000',     value: 1250,  key: 'b' },
-  { label: '2,000 – 10,000',  value: 6000,  key: 'c' },
+  { label: '500 - 2,000',     value: 1250,  key: 'b' },
+  { label: '2,000 - 10,000',  value: 6000,  key: 'c' },
   { label: 'Over 10,000',     value: 15000, key: 'd' },
 ];
 
 const QUALITY_OPTIONS = [
   { key: 'very_messy',    label: 'Very messy',    desc: 'Duplicates everywhere, inconsistent naming, lots of blanks', color: '#dc2626', bg: '#fef2f2' },
   { key: 'mostly_messy',  label: 'Mostly messy',  desc: 'Significant issues across most records',                    color: '#ea580c', bg: '#fff7ed' },
-  { key: 'mixed',         label: 'Mixed',          desc: 'Some clean areas, some problematic — typical ERP output',   color: '#ca8a04', bg: '#fefce8' },
+  { key: 'mixed',         label: 'Mixed',          desc: 'Some clean areas, some problematic: typical ERP output',   color: '#ca8a04', bg: '#fefce8' },
   { key: 'mostly_clean',  label: 'Mostly clean',  desc: 'Minor issues only, generally well structured',              color: '#16a34a', bg: '#f0fdf4' },
 ];
 
@@ -116,7 +116,7 @@ function calcEstimate({ spend, sources, volume, suppliers, quality, taxonomy, pr
   const cls1  = Math.max(ing2, Math.round(minDays * 0.30));
   const cls2  = Math.round(minDays * 0.72);
 
-  const taxonomyBonus = { none: '+3–5 days for taxonomy design', partial: '+1–2 days for gap-filling', exists: 'Using your existing structure', structured: 'Mapped directly to your taxonomy' };
+  const taxonomyBonus = { none: '+3-5 days for taxonomy design', partial: '+1-2 days for gap-filling', exists: 'Using your existing structure', structured: 'Mapped directly to your taxonomy' };
 
   return { minDays, maxDays, cMin, cMax, dupMin, dupMax, savMin, savMax, ing2, cln2, cls1, cls2, taxonomyNote: taxonomyBonus[taxonomy] || '' };
 }
@@ -169,7 +169,7 @@ function StepIndicator({ current }) {
 }
 
 export default function ScopingPage() {
-  useSEO({ title: 'Project Scoping Tool — Dolphin AI Implementation Estimate', description: 'Estimate your Dolphin AI implementation timeline and scope. Enter your spend volume and data sources for a customized project plan.' });
+  useSEO({ title: 'Project Scoping Tool | Dolphin AI Implementation Estimate', description: 'Estimate your Dolphin AI implementation timeline and scope. Enter your spend volume and data sources for a customized project plan.' });
   const [step, setStep] = useState(0);
   const [spend, setSpend]         = useState(null);
   const [sources, setSources]     = useState(null);
@@ -206,7 +206,7 @@ export default function ScopingPage() {
                 How long will <span style={{ color: '#E06820' }}>your project</span> take?
               </h1>
               <p style={{ color: '#6b7280', maxWidth: 520, margin: '0 auto', fontSize: 16 }}>
-                Answer 3 quick questions about your data and we'll give you a realistic estimate — timeline, cleanup effort, and savings potential.
+                Answer 3 quick questions about your data and we'll give you a realistic estimate: timeline, cleanup effort, and savings potential.
               </p>
             </div>
 
@@ -372,7 +372,7 @@ export default function ScopingPage() {
                     Estimated time to first results
                   </div>
                   <div style={{ fontSize: 'clamp(48px,8vw,72px)', fontWeight: 900, lineHeight: 1, color: '#fff', marginBottom: 8 }}>
-                    {estimate.minDays}–{estimate.maxDays}
+                    {estimate.minDays}-{estimate.maxDays}
                     <span style={{ fontSize: 24, fontWeight: 400, marginLeft: 8 }}>days</span>
                   </div>
                   <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: 14, marginTop: 12 }}>
@@ -391,26 +391,26 @@ export default function ScopingPage() {
                     {
                       icon: <TrendingUp size={22}/>, color: '#16a34a', bg: '#f0fdf4',
                       label: 'Estimated savings potential',
-                      value: `${fmt(estimate.savMin)} – ${fmt(estimate.savMax)}`,
-                      sub: `${Math.round(estimate.savMin/spend.value*100)}–${Math.round(estimate.savMax/spend.value*100)}% of your annual spend`,
+                      value: `${fmt(estimate.savMin)} - ${fmt(estimate.savMax)}`,
+                      sub: `${Math.round(estimate.savMin/spend.value*100)}-${Math.round(estimate.savMax/spend.value*100)}% of your annual spend`,
                     },
                     {
                       icon: <Database size={22}/>, color: '#0369a1', bg: '#e0f2fe',
                       label: 'Records requiring cleanup',
-                      value: `${estimate.cMin}–${estimate.cMax}%`,
+                      value: `${estimate.cMin}-${estimate.cMax}%`,
                       sub: 'Automatically cleaned by Dolphin AI',
                     },
                     {
                       icon: <Users size={22}/>, color: '#7c3aed', bg: '#f5f3ff',
                       label: 'Estimated duplicate suppliers',
-                      value: `${estimate.dupMin.toLocaleString()} – ${estimate.dupMax.toLocaleString()}`,
+                      value: `${estimate.dupMin.toLocaleString()} - ${estimate.dupMax.toLocaleString()}`,
                       sub: `Out of your ~${suppliers.label} suppliers`,
                     },
                     {
                       icon: <Zap size={22}/>, color: '#E06820', bg: '#fff3eb',
                       label: 'Classification accuracy',
                       value: '95%+',
-                      sub: 'Across L1–L4 taxonomy levels',
+                      sub: 'Across L1-L4 taxonomy levels',
                     },
                   ].map(m => (
                     <div key={m.label} style={{ background: '#fff', border: '1.5px solid #e5e7eb', borderRadius: 14, padding: '20px 18px' }}>
@@ -430,7 +430,7 @@ export default function ScopingPage() {
                       color: '#E06820',
                       bg: '#fff8f2',
                       title: 'Discovery',
-                      days: `Days 1–${estimate.ing2}`,
+                      days: `Days 1-${estimate.ing2}`,
                       status: 'Kick-off',
                       summary: 'We align on scope, access, and success criteria before any data is touched.',
                       deliverable: 'Signed-off project charter + data access checklist',
@@ -446,13 +446,13 @@ export default function ScopingPage() {
                       color: '#0369a1',
                       bg: '#e0f2fe',
                       title: 'Data Ingestion',
-                      days: `Days ${estimate.ing2}–${estimate.cln2}`,
+                      days: `Days ${estimate.ing2}-${estimate.cln2}`,
                       status: 'In progress',
-                      summary: 'Secure extraction of your spend data — no IT project, no manual exports.',
+                      summary: 'Secure extraction of your spend data. No IT project, no manual exports.',
                       deliverable: 'Full data inventory report with record counts and source breakdown',
                       items: [
                         'Connect to your systems via secure API or encrypted file transfer',
-                        'Run initial completeness scan — flag missing fields, date gaps, currency inconsistencies',
+                        'Run initial completeness scan to flag missing fields, date gaps, currency inconsistencies',
                         'Deduplicate across sources and reconcile overlapping transaction records',
                         'Produce a data health scorecard before any cleaning begins',
                       ],
@@ -462,14 +462,14 @@ export default function ScopingPage() {
                       color: '#7c3aed',
                       bg: '#f5f3ff',
                       title: 'Cleaning & Classification',
-                      days: `Days ${estimate.cls1}–${estimate.cls2}`,
+                      days: `Days ${estimate.cls1}-${estimate.cls2}`,
                       status: 'Configuration',
-                      summary: 'AI resolves data issues where confidence is high. Everything else goes to a review queue — nothing is silently accepted.',
+                      summary: 'AI resolves data issues where confidence is high. Everything else goes to a review queue. Nothing is silently accepted.',
                       deliverable: 'Cleaned dataset + classification report with confidence scores',
                       items: [
-                        'Supplier name normalization using NLP fuzzy matching — eliminating variants and duplicates',
+                        'Supplier name normalization using NLP fuzzy matching, eliminating variants and duplicates',
                         'Blank fields inferred from transaction history and context',
-                        'Every transaction mapped to your taxonomy at L1–L4 with 95%+ accuracy',
+                        'Every transaction mapped to your taxonomy at L1-L4 with 95%+ accuracy',
                         'Low-confidence classifications surfaced in a review queue for human sign-off',
                       ],
                     },
@@ -478,7 +478,7 @@ export default function ScopingPage() {
                       color: '#ca8a04',
                       bg: '#fefce8',
                       title: 'Testing & Validation',
-                      days: `Days ${estimate.cls2}–${estimate.maxDays}`,
+                      days: `Days ${estimate.cls2}-${estimate.maxDays}`,
                       status: 'QA',
                       summary: 'You review a sample of results. We adjust until the output matches your expectations.',
                       deliverable: 'Validated dataset with final QA sign-off before dashboard build',
@@ -499,10 +499,10 @@ export default function ScopingPage() {
                       summary: 'Dashboards go live. Your team gets access, a walkthrough, and everything they need to act on the data.',
                       deliverable: 'Live dashboards + user training session + handover documentation',
                       items: [
-                        'Spend by category (L1–L4), supplier rankings, trend charts — all live',
+                        'Spend by category (L1 to L4), supplier rankings, trend charts, all live',
                         'Role-based access set up: leadership, category managers, finance',
                         'Walkthrough session with your core team',
-                        'Ongoing data refresh configured — new transactions classified automatically',
+                        'Ongoing data refresh configured, new transactions classified automatically',
                       ],
                     },
                   ];
@@ -567,7 +567,7 @@ export default function ScopingPage() {
                       {priorities.map(pk => {
                         const p = PRIORITY_OPTIONS.find(o => o.key === pk);
                         const deliverables = {
-                          visibility:  'Spend breakdown by L1–L4 category, time trend charts, top-supplier rankings',
+                          visibility:  'Spend breakdown by L1-L4 category, time trend charts, top-supplier rankings',
                           savings:     'Savings opportunity ranking with dollar estimates, tail spend analysis, consolidation targets',
                           suppliers:   'Deduplicated supplier master, canonical vendor names, concentration risk report',
                           compliance:  'On-contract vs off-contract spend split, contract expiry alerts, compliance trend',
@@ -622,7 +622,7 @@ export default function ScopingPage() {
                   <AlertTriangle size={18} style={{ color: '#E06820', flexShrink: 0, marginTop: 2 }}/>
                   <div>
                     <div style={{ fontSize: 13, color: '#6b7280', lineHeight: 1.6 }}>
-                      These timelines are based on what you've told us. Until we look at a sample of your actual data, we can't confirm the exact scope. Data access delays, ERP complexity, and taxonomy decisions are the most common reasons projects shift — which is why we do a proper discovery before committing to a plan.
+                      These timelines are based on what you've told us. Until we look at a sample of your actual data, we can't confirm the exact scope. Data access delays, ERP complexity, and taxonomy decisions are the most common reasons projects shift, which is why we do a proper discovery before committing to a plan.
                     </div>
                   </div>
                 </div>
@@ -640,7 +640,7 @@ export default function ScopingPage() {
                 <div style={{ background: 'linear-gradient(135deg, #1A1A1A 0%, #2a2a2a 60%, #7a3010 100%)', borderRadius: 16, padding: '32px 28px', textAlign: 'center', color: '#fff' }}>
                   <h3 style={{ fontSize: 20, fontWeight: 800, marginBottom: 8 }}>Ready to get your detailed proposal?</h3>
                   <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: 14, marginBottom: 24 }}>
-                    Book a 30-min demo and we'll show you exactly what this looks like on your actual data — no commitment required.
+                    Book a 30-min demo and we'll show you exactly what this looks like on your actual data. No commitment required.
                   </p>
                   <Link to="/book-demo" className="btn btn-primary btn-lg" style={{ border: 'none' }}>
                     Book a Demo <ArrowRight size={15}/>

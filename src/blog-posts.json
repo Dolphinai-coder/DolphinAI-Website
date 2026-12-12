@@ -127,7 +127,7 @@
         "type": "image",
         "src": "/blog/ai-supplier-spend-analysis-supply-chain/1-supplier-record-normalization.webp",
         "alt": "Three stages left to right: a supplier spreadsheet listing ABC Technologies Ltd, ABC Tech, A.B.C. Technologies and ABC Technology Services; an AI matching step that compares name variations and flags uncertain records; and a proposed standard record where three entries are marked likely match and one needs checking, followed by a human validation step",
-        "caption": "The AI proposes matches; a person confirms them. Illustrative names — similar names alone do not prove the same legal entity.",
+        "caption": "The AI proposes matches; a person confirms them. Illustrative names. Similar names alone do not prove the same legal entity.",
         "width": 480,
         "height": 270
       },
@@ -599,7 +599,7 @@
       {
         "type": "image",
         "src": "/blog/spend-analytics-metrics-supply-chain-teams/2-spend-analytics-metrics-overview.webp",
-        "alt": "A row of metric tiles — total spend, suppliers, transactions, purchase orders, invoices and classified share — above a spend trend chart, a spend by category donut and a ranked list of top suppliers by spend",
+        "alt": "A row of metric tiles: total spend, suppliers, transactions, purchase orders, invoices and classified share, above a spend trend chart, a spend by category donut and a ranked list of top suppliers by spend",
         "caption": "The metrics described below, shown together. All figures are illustrative sample data.",
         "width": 480,
         "height": 268
@@ -1315,7 +1315,7 @@
       {
         "type": "image",
         "src": "/blog/spend-visibility-vs-traditional-purchasing-reports/3-fragmented-purchasing-data.webp",
-        "alt": "Five separate sources — ERP system, Excel spreadsheet, supplier database, invoice records and purchasing transactions — each flowing along its own line into one spend overview dashboard",
+        "alt": "Five separate sources (ERP system, Excel spreadsheet, supplier database, invoice records and purchasing transactions) each flowing along its own line into one spend overview dashboard",
         "caption": "Purchasing data usually arrives from several systems at once, in different formats.",
         "width": 480,
         "height": 268
@@ -2280,7 +2280,7 @@
         "type": "image",
         "src": "/blog/improve-spend-visibility-supply-chain/3-supplier-normalization-example.webp",
         "alt": "Three source records named ABC Industrial Ltd., ABC Ind. and A.B.C. Industrial passing through a review and verify step, then resolving to a single verified supplier record with supplier ID, category and location",
-        "caption": "Illustrative example. Name similarity alone is not proof that records belong to the same supplier — matches should be confirmed against identifiers such as tax ID, registered address or bank details, and reviewed before records are merged.",
+        "caption": "Illustrative example. Name similarity alone is not proof that records belong to the same supplier. Matches should be confirmed against identifiers such as tax ID, registered address or bank details, and reviewed before records are merged.",
         "width": 1200,
         "height": 675
       },
@@ -2457,12 +2457,12 @@
     "author": "Dolphin AI Team",
     "readTime": "5 min read",
     "featured": false,
-    "excerpt": "Most finance teams don't know what they don't know. When 30–50% of spend is unclassified, the real cost isn't just wasted budget — it's the decisions you can't make.",
+    "excerpt": "Most finance teams don't know what they don't know. When 30-50% of spend is unclassified, the real cost isn't just wasted budget. It's the decisions you can't make.",
     "hero": "",
     "content": [
       {
         "type": "paragraph",
-        "text": "Every organization has a spend classification problem. The question isn't whether your data is messy — it's how much that mess is costing you in decisions you can't make, suppliers you can't benchmark, and savings you can't capture."
+        "text": "Every organization has a spend classification problem. The question isn't whether your data is messy. It's how much that mess is costing you in decisions you can't make, suppliers you can't benchmark, and savings you can't capture."
       },
       {
         "type": "heading",
@@ -2474,7 +2474,7 @@
       },
       {
         "type": "callout",
-        "text": "Industry benchmarks consistently show that 30–50% of enterprise spend data is either unclassified or misclassified when first extracted from source systems."
+        "text": "Industry benchmarks consistently show that 30-50% of enterprise spend data is either unclassified or misclassified when first extracted from source systems."
       },
       {
         "type": "heading",
@@ -2482,7 +2482,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The direct cost of unclassified spend is almost impossible to calculate — because it lives in opportunities missed, not in budget lines. You cannot benchmark supplier pricing if you don't know which category they belong to. You cannot identify consolidation opportunities if the same product appears under five different descriptions across three systems. You cannot report to leadership on category spend if the categories don't exist."
+        "text": "The direct cost of unclassified spend is almost impossible to calculate, because it lives in opportunities missed, not in budget lines. You cannot benchmark supplier pricing if you don't know which category they belong to. You cannot identify consolidation opportunities if the same product appears under five different descriptions across three systems. You cannot report to leadership on category spend if the categories don't exist."
       },
       {
         "type": "heading",
@@ -2490,7 +2490,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Modern spend classification AI reads raw transaction descriptions — the messy, abbreviated, inconsistent text that comes out of ERP systems — and maps each line to a structured taxonomy with confidence scoring. High-confidence classifications are applied automatically. Low-confidence ones go to a review queue. Nothing is silently accepted."
+        "text": "Modern spend classification AI reads raw transaction descriptions, the messy, abbreviated, inconsistent text that comes out of ERP systems, and maps each line to a structured taxonomy with confidence scoring. High-confidence classifications are applied automatically. Low-confidence ones go to a review queue. Nothing is silently accepted."
       },
       {
         "type": "paragraph",
@@ -2506,12 +2506,12 @@
     "author": "Dolphin AI Team",
     "readTime": "6 min read",
     "featured": false,
-    "excerpt": "Supply Chain analytics used to mean pivot tables and quarterly reviews. AI has changed what's possible — and the gap between early adopters and everyone else is widening fast.",
+    "excerpt": "Supply Chain analytics used to mean pivot tables and quarterly reviews. AI has changed what's possible, and the gap between early adopters and everyone else is widening fast.",
     "hero": "",
     "content": [
       {
         "type": "paragraph",
-        "text": "Three years ago, the state of the art in supply chain analytics was a well-maintained Power BI dashboard connected to a data warehouse that someone in IT agreed to update monthly. That was considered good. Today, that's the floor — and organizations still there are operating with a significant competitive disadvantage."
+        "text": "Three years ago, the state of the art in supply chain analytics was a well-maintained Power BI dashboard connected to a data warehouse that someone in IT agreed to update monthly. That was considered good. Today, that's the floor, and organizations still there are operating with a significant competitive disadvantage."
       },
       {
         "type": "heading",
@@ -2523,7 +2523,7 @@
       },
       {
         "type": "callout",
-        "text": "Organizations using AI-assisted spend classification report 60–80% reduction in time spent on data preparation, freeing analysts to focus on strategic decisions rather than data cleaning."
+        "text": "Organizations using AI-assisted spend classification report 60-80% reduction in time spent on data preparation, freeing analysts to focus on strategic decisions rather than data cleaning."
       },
       {
         "type": "heading",
@@ -2531,7 +2531,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Before any analytics can be trusted, supplier data must be clean. 'Microsoft', 'Microsoft Corp', 'MSFT', and 'Microsoft Corporation Ltd' are the same supplier — but in a raw ERP export, they look like four different vendors. AI entity resolution maps them to a single canonical record, giving you an accurate view of total relationship spend."
+        "text": "Before any analytics can be trusted, supplier data must be clean. 'Microsoft', 'Microsoft Corp', 'MSFT', and 'Microsoft Corporation Ltd' are the same supplier, but in a raw ERP export, they look like four different vendors. AI entity resolution maps them to a single canonical record, giving you an accurate view of total relationship spend."
       },
       {
         "type": "heading",
@@ -2539,7 +2539,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The most important insight for supply chain leaders is that the data you need has almost certainly always existed in your systems. ERP transactions, purchase orders, invoice lines — the raw material for world-class supply chain analytics is already there. The gap has always been in the cleaning, classification, and connection of that data. That gap is now closeable in weeks, not years."
+        "text": "The most important insight for supply chain leaders is that the data you need has almost certainly always existed in your systems. ERP transactions, purchase orders, invoice lines: the raw material for world-class supply chain analytics is already there. The gap has always been in the cleaning, classification, and connection of that data. That gap is now closeable in weeks, not years."
       }
     ]
   },
@@ -2551,12 +2551,12 @@
     "author": "Dolphin AI Team",
     "readTime": "7 min read",
     "featured": false,
-    "excerpt": "Most spend analysis still starts in Excel. That's not a problem — until it is. Here's how to know when you've outgrown spreadsheets, and what the migration actually looks like.",
+    "excerpt": "Most spend analysis still starts in Excel. That's not a problem, until it is. Here's how to know when you've outgrown spreadsheets, and what the migration actually looks like.",
     "hero": "",
     "content": [
       {
         "type": "paragraph",
-        "text": "There is nothing wrong with Excel. For a team managing spend analysis for a business with a handful of suppliers and clean GL data, a well-structured spreadsheet is a perfectly reasonable tool. The problem isn't Excel — it's using Excel for problems Excel wasn't built to solve."
+        "text": "There is nothing wrong with Excel. For a team managing spend analysis for a business with a handful of suppliers and clean GL data, a well-structured spreadsheet is a perfectly reasonable tool. The problem isn't Excel. It's using Excel for problems Excel wasn't built to solve."
       },
       {
         "type": "heading",
@@ -2568,7 +2568,7 @@
       },
       {
         "type": "callout",
-        "text": "The average enterprise supply chain team spends 12–15 hours per month manually cleaning and classifying spend data in spreadsheets. That's time that could be spent on supplier negotiations and savings initiatives."
+        "text": "The average enterprise supply chain team spends 12-15 hours per month manually cleaning and classifying spend data in spreadsheets. That's time that could be spent on supplier negotiations and savings initiatives."
       },
       {
         "type": "heading",
@@ -2584,7 +2584,7 @@
       },
       {
         "type": "paragraph",
-        "text": "For most teams, the goal isn't to eliminate Excel — it's to eliminate Excel as the system of record for raw, unclean data. Once spend is classified and cleaned, exporting to Excel for ad-hoc analysis, board presentations, or finance integration remains a completely valid workflow. The difference is that you're exporting from a trusted source, not working around an untrustworthy one."
+        "text": "For most teams, the goal isn't to eliminate Excel. It's to eliminate Excel as the system of record for raw, unclean data. Once spend is classified and cleaned, exporting to Excel for ad-hoc analysis, board presentations, or finance integration remains a completely valid workflow. The difference is that you're exporting from a trusted source, not working around an untrustworthy one."
       }
     ]
   },
@@ -2601,7 +2601,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Spend classification debt accumulates slowly and announces itself suddenly — usually when a CFO asks a question no one can answer, or when a supplier audit reveals that three different business units have been buying the same product from five different vendors at five different prices."
+        "text": "Spend classification debt accumulates slowly and announces itself suddenly, usually when a CFO asks a question no one can answer, or when a supplier audit reveals that three different business units have been buying the same product from five different vendors at five different prices."
       },
       {
         "type": "heading",
@@ -2609,7 +2609,7 @@
       },
       {
         "type": "paragraph",
-        "text": "If generating a spend report requires significant manual effort — exporting from multiple systems, reconciling categories, de-duplicating supplier names — that's a classification problem presenting as a reporting problem. Classified spend data should produce reports in minutes, not days."
+        "text": "If generating a spend report requires significant manual effort (exporting from multiple systems, reconciling categories, de-duplicating supplier names) that's a classification problem presenting as a reporting problem. Classified spend data should produce reports in minutes, not days."
       },
       {
         "type": "heading",
@@ -2617,7 +2617,7 @@
       },
       {
         "type": "paragraph",
-        "text": "When finance, supply chain, and operations all have different answers to 'how much did we spend with Supplier X last quarter', the root cause is almost always inconsistent classification and supplier normalization. The data is there — it just isn't coherent."
+        "text": "When finance, supply chain, and operations all have different answers to 'how much did we spend with Supplier X last quarter', the root cause is almost always inconsistent classification and supplier normalization. The data is there. It just isn't coherent."
       },
       {
         "type": "heading",
@@ -2625,7 +2625,7 @@
       },
       {
         "type": "paragraph",
-        "text": "If you look at your top suppliers by spend and something feels off — a supplier you know is significant isn't on the list, or an unfamiliar name is near the top — it's often because spend is fragmented across multiple supplier name variations."
+        "text": "If you look at your top suppliers by spend and something feels off, a supplier you know is significant isn't on the list, or an unfamiliar name is near the top, it's often because spend is fragmented across multiple supplier name variations."
       },
       {
         "type": "heading",
@@ -2641,7 +2641,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The quietest sign of a spend data problem is when leadership stops asking for spend reports — not because they don't want the information, but because they've learned the numbers can't be trusted. Rebuilding that trust starts with classification."
+        "text": "The quietest sign of a spend data problem is when leadership stops asking for spend reports, not because they don't want the information, but because they've learned the numbers can't be trusted. Rebuilding that trust starts with classification."
       }
     ]
   }

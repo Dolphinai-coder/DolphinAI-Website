@@ -112,7 +112,7 @@ export default function SiteSearch() {
             <div className="site-search-body">
               {q.trim().length < 2 ? (
                 <p className="site-search-hint">
-                  Type to search across every page and article — pricing, security, onboarding, the blog.
+                  Type to search across every page and article: pricing, security, onboarding, the blog.
                 </p>
               ) : results.length === 0 ? (
                 <p className="site-search-hint">

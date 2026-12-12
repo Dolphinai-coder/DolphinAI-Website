@@ -6,7 +6,7 @@ const PILLARS = [
   {
     icon: <Lock size={22} />,
     title: 'Encryption in transit & at rest',
-    body: 'All data is encrypted in transit using TLS 1.2+ and encrypted at rest using AES-256. This applies to every spend file, API call, and database record — without exception.',
+    body: 'All data is encrypted in transit using TLS 1.2+ and encrypted at rest using AES-256. This applies to every spend file, API call, and database record, without exception.',
   },
   {
     icon: <Server size={22} />,
@@ -63,7 +63,7 @@ const COMPLIANCE = [
     name: 'Security review',
     state: 'live',
     stateLabel: 'Available on request',
-    body: 'We complete standard vendor security questionnaires and provide a written security summary covering our architecture, data flows, subprocessors and controls — enough for your IT security team to assess us before the SOC 2 report exists.',
+    body: 'We complete standard vendor security questionnaires and provide a written security summary covering our architecture, data flows, subprocessors and controls, enough for your IT security team to assess us before the SOC 2 report exists.',
   },
 ];
 

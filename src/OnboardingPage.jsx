@@ -20,8 +20,8 @@ const CLEAN_DATA = [
   { supplier: 'Microsoft Corporation', desc: 'Software license renewal',      category: 'IT > Software > Subcription/License',          amount: '$12,450', conf: 99 },
   { supplier: 'Microsoft Corporation', desc: 'Software license renewal',      category: 'IT > Software > Subcription/License',          amount: '$8,200',  conf: 99 },
   { supplier: 'Microsoft Corporation', desc: 'Cloud infrastructure services', category: 'IT > Network > Cloud Services',                amount: '$31,000', conf: 97 },
-  { supplier: 'Staples Inc.',          desc: 'Office supplies — miscellaneous',category: 'Admin > Office Supplies & Equipment > Paper',  amount: '$340',    conf: 94 },
-  { supplier: 'Staples Inc.',          desc: 'Office supplies — miscellaneous',category: 'Admin > Office Supplies & Equipment > Paper',  amount: '$215',    conf: 94 },
+  { supplier: 'Staples Inc.',          desc: 'Office supplies, miscellaneous',category: 'Admin > Office Supplies & Equipment > Paper',  amount: '$340',    conf: 94 },
+  { supplier: 'Staples Inc.',          desc: 'Office supplies, miscellaneous',category: 'Admin > Office Supplies & Equipment > Paper',  amount: '$215',    conf: 94 },
   { supplier: 'DHL Global Forwarding', desc: 'Freight charges Q3',            category: 'Logistics > Transportation > Freight Forwarder',amount: '$4,800',  conf: 98 },
   { supplier: 'DHL Global Forwarding', desc: 'International shipping',        category: 'Logistics > Transportation > Freight Forwarder',amount: '$1,200',  conf: 98 },
   { supplier: 'Consolidated Vendors',  desc: 'Purchase order #88821',         category: 'MRO > MRO Other > MRO Other',                  amount: '$6,700',  conf: 71 },
@@ -34,7 +34,7 @@ const PHASES = [
     bg: '#e0f2fe',
     icon: <Database size={22}/>,
     title: 'Data Ingestion',
-    duration: 'Days 1–3',
+    duration: 'Days 1-3',
     what: 'We connect to your source systems, extract all spend data, and run an initial completeness check. Access setup, data transfer, and format validation all happen in this phase.',
     how: [
       'Direct connector to SAP, Oracle, Dynamics 365, Coupa, or Workday',
@@ -42,7 +42,7 @@ const PHASES = [
       'All data encrypted in transit and processed in your security boundary',
       'A full data inventory report is generated before moving to cleaning',
     ],
-    stat: { value: '1–3 days', label: 'Typical ingestion window' },
+    stat: { value: '1-3 days', label: 'Typical ingestion window' },
   },
   {
     number: '02',
@@ -50,13 +50,13 @@ const PHASES = [
     bg: '#fefce8',
     icon: <Zap size={22}/>,
     title: 'Automated Cleaning',
-    duration: 'Days 3–8',
-    what: 'AI scans every record for errors, blanks, duplicates, and inconsistencies — then fixes them automatically, flagging anything it can\'t resolve with confidence.',
+    duration: 'Days 3-8',
+    what: 'AI scans every record for errors, blanks, duplicates, and inconsistencies, then fixes them automatically, flagging anything it can\'t resolve with confidence.',
     how: [
       'Supplier name deduplication using NLP fuzzy matching',
       'Blank fields inferred from context and transaction history',
       'Formatting standardized across all sources (dates, currencies, codes)',
-      'Every change logged with reason — full audit trail maintained',
+      'Every change logged with reason, full audit trail maintained',
     ],
     stat: { value: '87%', label: 'Of issues resolved automatically' },
   },
@@ -66,12 +66,12 @@ const PHASES = [
     bg: '#f5f3ff',
     icon: <Layers3 size={22}/>,
     title: 'Spend Classification',
-    duration: 'Days 6–14',
-    what: 'Every transaction is mapped to your taxonomy — down to Level 4 — using a combination of AI and your own business rules. Low-confidence results are flagged for human review.',
+    duration: 'Days 6-14',
+    what: 'Every transaction is mapped to your taxonomy, down to Level 4, using a combination of AI and your own business rules. Low-confidence results are flagged for human review.',
     how: [
       'Works with any taxonomy: UNSPSC, custom, or hybrid',
       'Confidence score assigned to every classification',
-      'Low-confidence items surfaced in a review queue — not silently accepted',
+      'Low-confidence items surfaced in a review queue, not silently accepted',
       'Your corrections feed back into the model for continuous improvement',
     ],
     stat: { value: '95%+', label: 'Classification accuracy' },
@@ -82,8 +82,8 @@ const PHASES = [
     bg: '#f0fdf4',
     icon: <TrendingUp size={22}/>,
     title: 'Enrichment & Validation',
-    duration: 'Days 10–18',
-    what: 'Cleaned and classified data is enriched with supplier intelligence — country of origin, industry, risk tier, and contract status — then validated before any dashboard is published.',
+    duration: 'Days 10-18',
+    what: 'Cleaned and classified data is enriched with supplier intelligence, including country of origin, industry, risk tier, and contract status, then validated before any dashboard is published.',
     how: [
       'Supplier records cross-referenced against public business databases',
       'Risk tiers assigned based on spend concentration and geography',
@@ -98,15 +98,15 @@ const PHASES = [
     bg: '#fff3eb',
     icon: <BarChart3 size={22}/>,
     title: 'Dashboard Delivery',
-    duration: 'Days 14–30',
+    duration: 'Days 14-30',
     what: 'Your dashboards go live. Every KPI, chart, and table updates automatically as new transactions arrive. No manual refresh, no exports, no waiting.',
     how: [
       'Pre-built views for leadership, category managers, and finance',
-      'Spend by category (L1–L4), supplier rankings, trend charts',
+      'Spend by category (L1-L4), supplier rankings, trend charts',
       'Anomaly alerts and savings opportunities surfaced automatically',
       'Export to PDF, Excel, or CSV in one click',
     ],
-    stat: { value: 'Day 14–30', label: 'First live dashboard' },
+    stat: { value: 'Day 14-30', label: 'First live dashboard' },
   },
 ];
 
@@ -118,13 +118,13 @@ const SCENARIOS = [
     border: '#fde0c4',
     spend: 'Under $100M',
     lines: 'Under 20K lines',
-    sources: '1–2 systems',
+    sources: '1-2 systems',
     quality: 'Mixed',
-    timeline: '7–14 days',
-    cleanup: '10–20%',
+    timeline: '7-14 days',
+    cleanup: '10-20%',
     accuracy: '95%+',
-    duplicates: '5–15%',
-    savings: '3–5% of spend',
+    duplicates: '5-15%',
+    savings: '3-5% of spend',
     notes: 'Fastest path to results. Single-pass cleaning and classification. Dashboard typically delivered in the second week.',
   },
   {
@@ -132,15 +132,15 @@ const SCENARIOS = [
     color: '#C05818',
     bg: '#fff3eb',
     border: '#fcd9bc',
-    spend: '$100M – $500M',
-    lines: '20K – 100K lines',
-    sources: '2–4 systems',
+    spend: '$100M - $500M',
+    lines: '20K - 100K lines',
+    sources: '2-4 systems',
     quality: 'Mostly messy',
-    timeline: '2–4 weeks',
-    cleanup: '20–40%',
+    timeline: '2-4 weeks',
+    cleanup: '20-40%',
     accuracy: '95%+',
-    duplicates: '15–30%',
-    savings: '4–8% of spend',
+    duplicates: '15-30%',
+    savings: '4-8% of spend',
     notes: 'Multi-source reconciliation required. Supplier master typically contains significant duplicates. Two-pass classification recommended.',
   },
   {
@@ -148,16 +148,16 @@ const SCENARIOS = [
     color: '#1B2A4A',
     bg: '#f0f3f8',
     border: '#c8d4e8',
-    spend: '$500M – $2B',
-    lines: '100K – 500K lines',
-    sources: '4–8 systems',
+    spend: '$500M - $2B',
+    lines: '100K - 500K lines',
+    sources: '4-8 systems',
     quality: 'Very messy',
-    timeline: '4–8 weeks',
-    cleanup: '35–55%',
+    timeline: '4-8 weeks',
+    cleanup: '35-55%',
     accuracy: '95%+',
-    duplicates: '25–40%',
-    savings: '5–10% of spend',
-    notes: 'Complex multi-ERP environment. Taxonomy alignment across business units. Phased delivery — first category dashboard by week 3, full rollout by week 8.',
+    duplicates: '25-40%',
+    savings: '5-10% of spend',
+    notes: 'Complex multi-ERP environment. Taxonomy alignment across business units. Phased delivery: first category dashboard by week 3, full rollout by week 8.',
   },
   {
     label: 'Global',
@@ -168,11 +168,11 @@ const SCENARIOS = [
     lines: '500K+ lines',
     sources: '8+ systems',
     quality: 'Very messy + multi-currency',
-    timeline: '8–16 weeks',
-    cleanup: '45–65%',
+    timeline: '8-16 weeks',
+    cleanup: '45-65%',
     accuracy: '95%+',
-    duplicates: '30–50%',
-    savings: '6–12% of spend',
+    duplicates: '30-50%',
+    savings: '6-12% of spend',
     notes: 'Multi-entity, multi-currency, multi-language environment. Dedicated project manager assigned. Weekly progress reporting. Phased rollout by entity or region.',
   },
 ];
@@ -194,7 +194,7 @@ function DataIssueTag({ type }) {
 }
 
 export default function OnboardingPage() {
-  useSEO({ title: 'How Dolphin AI Onboarding Works — Go Live in 14–30 Days', description: 'Step-by-step onboarding process for Dolphin AI: data ingestion, cleaning, classification, and reporting — live in as little as 14 days with no IT resources required.' });
+  useSEO({ title: 'How Dolphin AI Onboarding Works | Go Live in 14 to 30 Days', description: 'Step-by-step onboarding process for Dolphin AI: data ingestion, cleaning, classification, and reporting, live in as little as 14 days with no IT resources required.' });
   return (
     <div className="site">
       <Navbar />
@@ -211,11 +211,11 @@ export default function OnboardingPage() {
               <span style={{ color: '#F07830' }}>to actionable intelligence</span>
             </h1>
             <p style={{ color: 'rgba(255,255,255,0.75)', fontSize: 18, maxWidth: 560, margin: '0 auto 36px', lineHeight: 1.6 }}>
-              Here's exactly what happens to your data from the moment you share it — every step, every fix, every result.
+              Here's exactly what happens to your data from the moment you share it: every step, every fix, every result.
             </p>
             <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
               {[
-                { icon: <Clock size={14}/>, text: 'First results in 14–30 days' },
+                { icon: <Clock size={14}/>, text: 'First results in 14-30 days' },
                 { icon: <CheckCircle2 size={14}/>, text: '95%+ classification accuracy' },
                 { icon: <Database size={14}/>, text: 'No IT project required' },
               ].map(b => (
@@ -242,7 +242,7 @@ export default function OnboardingPage() {
             <div style={{ background: '#fff', border: '1.5px solid #e5e7eb', borderRadius: 16, overflow: 'hidden', marginBottom: 20, boxShadow: '0 4px 24px rgba(0,0,0,0.06)' }}>
               <div style={{ background: '#fef2f2', padding: '12px 20px', display: 'flex', alignItems: 'center', gap: 8, borderBottom: '1px solid #fecaca' }}>
                 <XCircle size={16} style={{ color: '#dc2626' }}/>
-                <span style={{ fontWeight: 700, color: '#dc2626', fontSize: 14 }}>Raw ERP Export — Before Processing</span>
+                <span style={{ fontWeight: 700, color: '#dc2626', fontSize: 14 }}>Raw ERP Export: Before Processing</span>
                 <span style={{ marginLeft: 'auto', fontSize: 12, color: '#6b7280' }}>8 rows shown · 7 issues detected</span>
               </div>
               <div style={{ overflowX: 'auto' }}>
@@ -273,7 +273,7 @@ export default function OnboardingPage() {
                         <td style={{ padding: '10px 16px' }}>
                           <div style={{ display: 'flex', gap: 4, flexWrap: 'wrap' }}>
                             {row.issues.map((iss, j) => <DataIssueTag key={j} type={iss}/>)}
-                            {row.issues.length === 0 && <span style={{ color: '#9ca3af', fontSize: 12 }}>—</span>}
+                            {row.issues.length === 0 && <span style={{ color: '#9ca3af', fontSize: 12 }}>-</span>}
                           </div>
                         </td>
                       </tr>
@@ -309,7 +309,7 @@ export default function OnboardingPage() {
             <div style={{ background: '#fff', border: '1.5px solid #bbf7d0', borderRadius: 16, overflow: 'hidden', boxShadow: '0 4px 24px rgba(22,163,74,0.08)' }}>
               <div style={{ background: '#f0fdf4', padding: '12px 20px', display: 'flex', alignItems: 'center', gap: 8, borderBottom: '1px solid #bbf7d0' }}>
                 <CheckCircle2 size={16} style={{ color: '#16a34a' }}/>
-                <span style={{ fontWeight: 700, color: '#16a34a', fontSize: 14 }}>Processed Output — After Dolphin AI</span>
+                <span style={{ fontWeight: 700, color: '#16a34a', fontSize: 14 }}>Processed Output: After Dolphin AI</span>
                 <span style={{ marginLeft: 'auto', fontSize: 12, color: '#6b7280' }}>All issues resolved · Classified to L3</span>
               </div>
               <div style={{ overflowX: 'auto' }}>
@@ -354,7 +354,7 @@ export default function OnboardingPage() {
               <span className="eyebrow">The process</span>
               <h2 style={{ fontSize: 'clamp(24px,3.5vw,36px)', marginTop: 8 }}>5 phases, fully automated</h2>
               <p style={{ color: '#6b7280', maxWidth: 500, margin: '12px auto 0' }}>
-                Here's exactly what happens behind the scenes — and what you'll see at each stage.
+                Here's exactly what happens behind the scenes, and what you'll see at each stage.
               </p>
             </div>
 
@@ -367,7 +367,7 @@ export default function OnboardingPage() {
                     <div style={{ width: 64, height: 64, borderRadius: 16, background: phase.bg, color: phase.color, display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 12px', fontSize: 22 }}>
                       {phase.icon}
                     </div>
-                    <div style={{ fontSize: 11, fontWeight: 700, color: phase.color, textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: 4 }}>{phase.duration}{phase.number === '05' ? '5–14' : ''}</div>
+                    <div style={{ fontSize: 11, fontWeight: 700, color: phase.color, textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: 4 }}>{phase.duration}{phase.number === '05' ? '5-14' : ''}</div>
                     <div style={{ background: phase.bg, border: `1.5px solid ${phase.color}22`, borderRadius: 12, padding: '14px 10px', marginTop: 8 }}>
                       <div style={{ fontSize: 22, fontWeight: 900, color: phase.color }}>{phase.stat.value}</div>
                       <div style={{ fontSize: 11, color: '#6b7280', marginTop: 2, lineHeight: 1.3 }}>{phase.stat.label}</div>
@@ -461,7 +461,7 @@ export default function OnboardingPage() {
             <span className="eyebrow">Ready to start?</span>
             <h2 style={{ fontSize: 'clamp(26px,4vw,40px)', margin: '12px 0 16px' }}>See this on your actual data</h2>
             <p style={{ color: '#6b7280', fontSize: 16, marginBottom: 36, lineHeight: 1.6 }}>
-              In a 30-minute demo we connect to a sample of your data and walk you through exactly what your project will look like — timeline, cleanup rate, and first category report.
+              In a 30-minute demo we connect to a sample of your data and walk you through exactly what your project will look like: timeline, cleanup rate, and first category report.
             </p>
             <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
               <Link to="/book-demo" className="btn btn-primary btn-lg">Book a Demo <ArrowRight size={15}/></Link>

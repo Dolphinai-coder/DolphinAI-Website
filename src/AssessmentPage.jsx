@@ -113,19 +113,19 @@ export function ROICalculator() {
   const bySuppliers = activeSuppliers <= 500 ? 0 : activeSuppliers <= 1000 ? 1 : activeSuppliers <= 1500 ? 2 : activeSuppliers <= 2000 ? 3 : 4;
   const recommendedPlan = PLAN_TIERS[Math.max(bySpend, bySuppliers)];
 
-  // Formula 1 – Productivity Recovery: Team × Hours/week × 52 × 65% × hourly rate
+  // Formula 1 - Productivity Recovery: Team × Hours/week × 52 × 65% × hourly rate
   const productivity = Math.round(employees * hoursPerWeek * 52 * 0.65 * hourlyRate);
 
-  // Formula 2 – Classification Savings: Spend × improvable% × 2.5%
+  // Formula 2 - Classification Savings: Spend × improvable% × 2.5%
   // improvable% = (100 - wellClassified%) - 15  (conservative buffer)
   const improvablePct  = Math.max(0, (100 - classifiedPct) - 15);
   const spendSavings   = Math.round(spend * (improvablePct / 100) * 0.025);
 
-  // Formula 3 – Tail Spend Recovery: opposite of managed% minus 15 buffer
+  // Formula 3 - Tail Spend Recovery: opposite of managed% minus 15 buffer
   const effectiveTail  = Math.max(0, (100 - tailManagedPct) - 15);
   const tailSpend      = Math.round(spend * (effectiveTail / 100) * 0.025);
 
-  // Formula 5 – Supplier Consolidation: Spend × (100 - good% - 15) × 2.5%
+  // Formula 5 - Supplier Consolidation: Spend × (100 - good% - 15) × 2.5%
   const effectiveLeverage = Math.max(0, (100 - supplierOptPct) - 15);
   const consolidation     = Math.round(spend * (effectiveLeverage / 100) * 0.025);
 
@@ -133,13 +133,13 @@ export function ROICalculator() {
 
   const breakdown = [
     { icon: <Users size={15}/>,       label: 'Productivity Recovery',   value: productivity,  desc: 'Hours freed from manual data work',
-      tooltip: 'The value of time your team gets back when Dolphin AI handles manual data cleaning, formatting, and classification — freeing your people to focus on analysis and decisions instead.' },
+      tooltip: 'The value of time your team gets back when Dolphin AI handles manual data cleaning, formatting, and classification, freeing your people to focus on analysis and decisions instead.' },
     { icon: <BarChart3 size={15}/>,   label: 'Classification Savings',  value: spendSavings,  desc: 'Better visibility → better contracts',
       tooltip: 'When spend is accurately categorized, organization teams can benchmark suppliers, identify overspending, and negotiate better contracts. This saving reflects the improved sourcing decisions that accurate classification enables.' },
     { icon: <TrendingUp size={15}/>,  label: 'Tail Spend Recovery',     value: tailSpend,     desc: 'Unmanaged spend brought under control',
-      tooltip: 'Tail spend consists of many small purchases from unmanaged suppliers — often with no contracts, no negotiation, and inflated prices. Bringing this spend under control through better visibility and consolidation recovers significant value.' },
+      tooltip: 'Tail spend consists of many small purchases from unmanaged suppliers, often with no contracts, no negotiation, and inflated prices. Bringing this spend under control through better visibility and consolidation recovers significant value.' },
     { icon: <ShieldCheck size={15}/>, label: 'Supplier Consolidation',  value: consolidation, desc: 'Leverage from fewer, stronger suppliers',
-      tooltip: 'By consolidating spend across fewer, strategic suppliers, companies gain negotiating leverage and unlock volume discounts, better payment terms, and stronger partnerships — all of which translate into direct cost savings.' },
+      tooltip: 'By consolidating spend across fewer, strategic suppliers, companies gain negotiating leverage and unlock volume discounts, better payment terms, and stronger partnerships, all of which translate into direct cost savings.' },
   ];
 
   return (
@@ -155,12 +155,12 @@ export function ROICalculator() {
         <NumberField label="Employees managing spend data"
           value={employees} min={1} max={500} onChange={setEmployees}
           suffix="people"
-          tooltip="Number of people who spend time preparing, cleaning, or reporting on organization data — not just analysts, but anyone touching the data."
+          tooltip="Number of people who spend time preparing, cleaning, or reporting on organization data, not just analysts, but anyone touching the data."
           hint="Used to calculate time saved on manual data work." />
         <SliderField label="Average hourly rate"
           value={hourlyRate} min={15} max={200} step={5}
           onChange={setHourlyRate} display={v => `$${v}/hr`}
-          tooltip="Fully loaded cost per hour for your organization team — includes salary, benefits, and overhead. Typical range: $30–$80/hr."
+          tooltip="Fully loaded cost per hour for your organization team, including salary, benefits, and overhead. Typical range: $30 to $80/hr."
           hint="Used in the productivity savings formula." />
         <SliderField label="Hours spent on data work per employee / week"
           value={hoursPerWeek} min={1} max={40} step={0.5}
@@ -272,7 +272,7 @@ export function ROICalculator() {
 }
 
 export default function AssessmentPage() {
-  useSEO({ title: 'Free Spend Intelligence Assessment — Dolphin AI', description: 'Get a free estimate for your spend data project. Answer 5 questions about your data sources and volume to see scope, timeline, and ROI potential.' });
+  useSEO({ title: 'Free Spend Intelligence Assessment | Dolphin AI', description: 'Get a free estimate for your spend data project. Answer 5 questions about your data sources and volume to see scope, timeline, and ROI potential.' });
   return (
     <div className="site">
       <Navbar />

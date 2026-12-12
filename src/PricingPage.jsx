@@ -290,7 +290,7 @@ function PricingCalculator() {
         <div className="roi-headline">
           <span className="roi-hl-label">Estimated Year 1 ROI</span>
           <span className="roi-hl-value">
-            {roi <= 0 ? '—' : roi > 9999 ? '>9,999%' : `${roi.toLocaleString()}%`}
+            {roi <= 0 ? '-' : roi > 9999 ? '>9,999%' : `${roi.toLocaleString()}%`}
           </span>
           <span className="roi-hl-sub">Payback in {paybackText}</span>
         </div>
@@ -349,7 +349,7 @@ function PricingCalculator() {
 
 
 export default function PricingPage() {
-  useSEO({ title: 'Pricing — Dolphin AI Spend Intelligence Platform', description: 'Simple, transparent pricing for AI spend classification and supply chain analytics. See plans for mid-market and enterprise supply chain teams.' });
+  useSEO({ title: 'Pricing | Dolphin AI Spend Intelligence Platform', description: 'Simple, transparent pricing for AI spend classification and supply chain analytics. See plans for mid-market and enterprise supply chain teams.' });
   return (
     <div className="site">
       <Navbar />
@@ -394,7 +394,7 @@ export default function PricingPage() {
         {/* CTA */}
         <div className="pc-cta container">
           <h3>Want a precise quote based on your real data?</h3>
-          <p>Book a Demo — we'll estimate the scope, normalization effort, and savings potential for your specific data.</p>
+          <p>Book a Demo and we'll estimate the scope, normalization effort, and savings potential for your specific data.</p>
           <Link to="/book-demo" className="btn btn-primary btn-lg">
             Book a Demo <ArrowRight size={16} />
           </Link>
