@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
-import { Routes, Route, Link } from 'react-router-dom';
+import { Routes, Route, Link, useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import SiteSearch from './SiteSearch.jsx';
 import ExplainerVideo from './ExplainerVideo.jsx';
@@ -27,6 +27,7 @@ import PowerBIPage from './PowerBIPage.jsx';
 import BlogPage from './BlogPage.jsx';
 import BlogPostPage from './BlogPostPage.jsx';
 import CookieBanner from './CookieBanner.jsx';
+import { trackPageView } from './analytics.js';
 import {
   ArrowRight,
   BarChart3,
@@ -1018,7 +1019,24 @@ function HomePage() {
   );
 }
 
+/*
+  GA4 counts one page view per document load, and this app only ever loads one
+  document. Send a view on every route change instead, including the first.
+  useSEO sets the title in its own effect, so this waits a tick to read the
+  title the visitor actually sees rather than the previous page's.
+*/
+function usePageViews() {
+  const location = useLocation();
+  useEffect(() => {
+    const id = setTimeout(() => {
+      trackPageView(location.pathname + location.search);
+    }, 0);
+    return () => clearTimeout(id);
+  }, [location.pathname, location.search]);
+}
+
 export default function App() {
+  usePageViews();
   return (
     <Routes>
       <Route path="/" element={<HomePage />} />

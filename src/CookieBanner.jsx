@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import { grantAnalyticsConsent, denyAnalyticsConsent } from './analytics.js';
 
 export default function CookieBanner() {
   const [visible, setVisible] = useState(false);
@@ -10,11 +11,13 @@ export default function CookieBanner() {
 
   function accept() {
     localStorage.setItem('cookie_consent', 'accepted');
+    grantAnalyticsConsent();
     setVisible(false);
   }
 
   function decline() {
     localStorage.setItem('cookie_consent', 'declined');
+    denyAnalyticsConsent();
     setVisible(false);
   }
 
