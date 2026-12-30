@@ -8,6 +8,8 @@ const CATEGORY_COLORS = {
   'Spend Intelligence': { bg: '#FEF0E6', color: '#C05818' },
   'AI & Technology':   { bg: '#EEF2F8', color: '#1B4980' },
   'Getting Started':   { bg: '#EBF5EE', color: '#1A6640' },
+  'Spend Analytics':   { bg: '#FBF0E8', color: '#A5521F' },
+  'Comparison':        { bg: '#F2EFF7', color: '#5B3C88' },
 };
 
 function formatDate(str) {
