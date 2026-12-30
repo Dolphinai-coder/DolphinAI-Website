@@ -3,7 +3,7 @@
     "slug": "spend-analytics-vs-ap-automation-tools",
     "title": "Spend Analytics vs. AP Automation: Where Invoice Tools Stop and Visibility Begins",
     "category": "Comparison",
-    "date": "2027-02-03",
+    "date": "2026-12-15",
     "author": "Dolphin AI Team",
     "readTime": "5 min read",
     "featured": false,
@@ -108,7 +108,7 @@
     "slug": "automated-spend-classification-vs-rule-based-mapping",
     "title": "Automated AI Spend Classification vs. Rule-Based Mapping: A Practical Guide",
     "category": "Comparison",
-    "date": "2027-01-27",
+    "date": "2026-12-11",
     "author": "Dolphin AI Team",
     "readTime": "5 min read",
     "featured": false,
@@ -205,7 +205,7 @@
     "slug": "lightweight-spend-intelligence-vs-enterprise-s2p-suites",
     "title": "Lightweight Spend Intelligence vs. Enterprise S2P Suites for 100-500 Employee Companies",
     "category": "Comparison",
-    "date": "2027-01-20",
+    "date": "2026-12-08",
     "author": "Dolphin AI Team",
     "readTime": "5 min read",
     "featured": false,
@@ -302,7 +302,7 @@
     "slug": "ai-spend-analytics-vs-manual-spend-cubes",
     "title": "AI Spend Analytics vs. Traditional Spend Cubes: Which Scales for Mid-Market Teams?",
     "category": "Comparison",
-    "date": "2027-01-13",
+    "date": "2026-12-04",
     "author": "Dolphin AI Team",
     "readTime": "5 min read",
     "featured": false,
@@ -404,115 +404,6 @@
       {
         "type": "callout",
         "text": "Next Step & Internal Link: Still spending days every quarter rebuilding Excel or BI spend cubes? Share an anonymized vendor export with Dolphin AI to see how automated classification handles your real line items. Related reading: [Spend Visibility vs. Traditional Purchasing Reports: What's the Difference?](/blog/spend-visibility-vs-traditional-purchasing-reports)."
-      }
-    ]
-  },
-  {
-    "slug": "spend-intelligence-software-vs-erp-reporting",
-    "title": "Spend Intelligence Software vs. ERP Reporting: Why NetSuite & QuickBooks Aren't Enough",
-    "category": "Comparison",
-    "date": "2027-01-06",
-    "author": "Dolphin AI Team",
-    "readTime": "5 min read",
-    "featured": false,
-    "excerpt": "ERPs excel at recording transactions, not diagnosing vendor sprawl. Here is how finance teams decide when to add a dedicated spend intelligence layer.",
-    "hero": "",
-    "content": [
-      {
-        "type": "callout",
-        "text": "Quick Verdict: If you operate a single entity with fewer than 150 active vendors and only need clean monthly financial closes, native ERP reporting (NetSuite, QuickBooks, Sage Intacct) is usually enough. If you manage multiple entities, absorb acquisitions, deal with messy supplier naming, or spend hours exporting CSVs every quarter to analyze tail spend, you need a dedicated spend intelligence layer sitting cleanly on top of your ERP."
-      },
-      {
-        "type": "heading",
-        "text": "What ERPs Are Actually Built to Do"
-      },
-      {
-        "type": "paragraph",
-        "text": "Enterprise Resource Planning (ERP) platforms like NetSuite, QuickBooks, and Sage Intacct are systems of record. Their core job is financial control: posting journal entries, enforcing general ledger (GL) accuracy, tracking purchase orders, managing accounts payable, and maintaining an audit-ready close."
-      },
-      {
-        "type": "paragraph",
-        "text": "When a Controller asks an accounting question such as 'How much did we book to GL 6420 in Q3?' or 'Which invoices are still open past 60 days?', native ERP reports answer accurately and reliably."
-      },
-      {
-        "type": "heading",
-        "text": "Where ERP Reporting Breaks Down for Strategic Spend Decisions"
-      },
-      {
-        "type": "paragraph",
-        "text": "The gap appears the moment leadership asks a commercial sourcing question instead of an accounting question. Trying to answer 'How much did we really spend with FedEx across all subsidiaries, credit cards, and freight accounts last year?' exposes three structural limits of native ERP reports:"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Fragmented Vendor Records: Without strict master-data policing, the same supplier frequently enters the system under multiple spellings ('FedEx', 'FEDEX CORP', 'Federal Express Ground'). Native reports treat each as a separate vendor, masking your true negotiating leverage.",
-          "GL-Level Blindness: Broad general ledger codes like 'Office Supplies' or 'Miscellaneous Operating Expense' lump together completely different purchasing categories. You can see the total rising, but you cannot see which specific items or vendors drove the increase.",
-          "Multi-ERP & M&A Friction: Growing mid-market companies, especially PE-backed operators, rarely run on one clean ERP. When one subsidiary runs NetSuite and a newly acquired site runs QuickBooks, combining spend means exporting CSVs and stitching VLOOKUPs manually in Excel."
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "A Real-World Mid-Market Scenario"
-      },
-      {
-        "type": "paragraph",
-        "text": "Consider a 250-employee logistics company operating four regional warehouses. Each site manager orders packaging materials, safety gear, and maintenance parts from local distributors. Everything is coded properly for accounting close, so the Controller's monthly ERP report looks completely normal. Only when Finance manually exports 12 months of AP lines does the company discover it paid three different distributors for identical shrink-wrap, at prices varying by more than 18% between warehouses."
-      },
-      {
-        "type": "heading",
-        "text": "Side-by-Side Comparison"
-      },
-      {
-        "type": "table",
-        "head": [
-          "Dimension",
-          "Native ERP Reporting",
-          "Dedicated Spend Intelligence"
-        ],
-        "rows": [
-          [
-            "Primary Job",
-            "Financial accounting, close & audit",
-            "Cross-vendor sourcing & savings visibility"
-          ],
-          [
-            "Vendor Normalization",
-            "Manual cleanup inside ERP master",
-            "Automated entity & parent-child grouping"
-          ],
-          [
-            "Multi-ERP / M&A Readiness",
-            "Limited to single ERP instance",
-            "Combines NetSuite, QuickBooks & CSV exports"
-          ],
-          [
-            "Line-Item Context",
-            "Often buried in PDF attachments",
-            "Reads invoice & PO descriptions automatically"
-          ],
-          [
-            "Tail Spend Detection",
-            "Low (requires manual pivots)",
-            "Built-in fragmentation & anomaly flagging"
-          ],
-          [
-            "Maintenance Effort",
-            "Low for GL; high for ad-hoc Excel",
-            "Minimal once initial mapping is reviewed"
-          ]
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "When the Alternative Makes More Sense"
-      },
-      {
-        "type": "paragraph",
-        "text": "Stick with native ERP reporting alone if you run a single legal entity, work with a small stable vendor roster, have no recent M&A activity, and are not under pressure to find rapid vendor savings."
-      },
-      {
-        "type": "callout",
-        "text": "Next Step & Internal Link: Not sure how much vendor overlap or tail spend hides inside your ERP exports? Send Dolphin AI one anonymized CSV of last year's AP transactions and we will return a 1-page Tail Spend Snapshot, no ERP integration required. Related reading: [From Excel Chaos to Clean Spend Intelligence: A Practical Guide](/blog/excel-to-spend-intelligence)."
       }
     ]
   },
@@ -1039,6 +930,115 @@
       {
         "type": "paragraph",
         "text": "Dolphin AI supports this process by helping transform fragmented purchasing records into structured spend intelligence, making supplier-related purchasing activity easier to understand and analyze."
+      }
+    ]
+  },
+  {
+    "slug": "spend-intelligence-software-vs-erp-reporting",
+    "title": "Spend Intelligence Software vs. ERP Reporting: Why NetSuite & QuickBooks Aren't Enough",
+    "category": "Comparison",
+    "date": "2026-12-01",
+    "author": "Dolphin AI Team",
+    "readTime": "5 min read",
+    "featured": false,
+    "excerpt": "ERPs excel at recording transactions, not diagnosing vendor sprawl. Here is how finance teams decide when to add a dedicated spend intelligence layer.",
+    "hero": "",
+    "content": [
+      {
+        "type": "callout",
+        "text": "Quick Verdict: If you operate a single entity with fewer than 150 active vendors and only need clean monthly financial closes, native ERP reporting (NetSuite, QuickBooks, Sage Intacct) is usually enough. If you manage multiple entities, absorb acquisitions, deal with messy supplier naming, or spend hours exporting CSVs every quarter to analyze tail spend, you need a dedicated spend intelligence layer sitting cleanly on top of your ERP."
+      },
+      {
+        "type": "heading",
+        "text": "What ERPs Are Actually Built to Do"
+      },
+      {
+        "type": "paragraph",
+        "text": "Enterprise Resource Planning (ERP) platforms like NetSuite, QuickBooks, and Sage Intacct are systems of record. Their core job is financial control: posting journal entries, enforcing general ledger (GL) accuracy, tracking purchase orders, managing accounts payable, and maintaining an audit-ready close."
+      },
+      {
+        "type": "paragraph",
+        "text": "When a Controller asks an accounting question such as 'How much did we book to GL 6420 in Q3?' or 'Which invoices are still open past 60 days?', native ERP reports answer accurately and reliably."
+      },
+      {
+        "type": "heading",
+        "text": "Where ERP Reporting Breaks Down for Strategic Spend Decisions"
+      },
+      {
+        "type": "paragraph",
+        "text": "The gap appears the moment leadership asks a commercial sourcing question instead of an accounting question. Trying to answer 'How much did we really spend with FedEx across all subsidiaries, credit cards, and freight accounts last year?' exposes three structural limits of native ERP reports:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Fragmented Vendor Records: Without strict master-data policing, the same supplier frequently enters the system under multiple spellings ('FedEx', 'FEDEX CORP', 'Federal Express Ground'). Native reports treat each as a separate vendor, masking your true negotiating leverage.",
+          "GL-Level Blindness: Broad general ledger codes like 'Office Supplies' or 'Miscellaneous Operating Expense' lump together completely different purchasing categories. You can see the total rising, but you cannot see which specific items or vendors drove the increase.",
+          "Multi-ERP & M&A Friction: Growing mid-market companies, especially PE-backed operators, rarely run on one clean ERP. When one subsidiary runs NetSuite and a newly acquired site runs QuickBooks, combining spend means exporting CSVs and stitching VLOOKUPs manually in Excel."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A Real-World Mid-Market Scenario"
+      },
+      {
+        "type": "paragraph",
+        "text": "Consider a 250-employee logistics company operating four regional warehouses. Each site manager orders packaging materials, safety gear, and maintenance parts from local distributors. Everything is coded properly for accounting close, so the Controller's monthly ERP report looks completely normal. Only when Finance manually exports 12 months of AP lines does the company discover it paid three different distributors for identical shrink-wrap, at prices varying by more than 18% between warehouses."
+      },
+      {
+        "type": "heading",
+        "text": "Side-by-Side Comparison"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Dimension",
+          "Native ERP Reporting",
+          "Dedicated Spend Intelligence"
+        ],
+        "rows": [
+          [
+            "Primary Job",
+            "Financial accounting, close & audit",
+            "Cross-vendor sourcing & savings visibility"
+          ],
+          [
+            "Vendor Normalization",
+            "Manual cleanup inside ERP master",
+            "Automated entity & parent-child grouping"
+          ],
+          [
+            "Multi-ERP / M&A Readiness",
+            "Limited to single ERP instance",
+            "Combines NetSuite, QuickBooks & CSV exports"
+          ],
+          [
+            "Line-Item Context",
+            "Often buried in PDF attachments",
+            "Reads invoice & PO descriptions automatically"
+          ],
+          [
+            "Tail Spend Detection",
+            "Low (requires manual pivots)",
+            "Built-in fragmentation & anomaly flagging"
+          ],
+          [
+            "Maintenance Effort",
+            "Low for GL; high for ad-hoc Excel",
+            "Minimal once initial mapping is reviewed"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When the Alternative Makes More Sense"
+      },
+      {
+        "type": "paragraph",
+        "text": "Stick with native ERP reporting alone if you run a single legal entity, work with a small stable vendor roster, have no recent M&A activity, and are not under pressure to find rapid vendor savings."
+      },
+      {
+        "type": "callout",
+        "text": "Next Step & Internal Link: Not sure how much vendor overlap or tail spend hides inside your ERP exports? Send Dolphin AI one anonymized CSV of last year's AP transactions and we will return a 1-page Tail Spend Snapshot, no ERP integration required. Related reading: [From Excel Chaos to Clean Spend Intelligence: A Practical Guide](/blog/excel-to-spend-intelligence)."
       }
     ]
   },
