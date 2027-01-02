@@ -57,9 +57,7 @@ export default function WatchPage() {
     title:       video.seoTitle,
     description: video.seoDesc,
     image:       `https://www.dolphinaipro.com${video.ogImage}`,
-    url:         `https://www.dolphinaipro.com/watch${key === 'explainer' ? '' : `?v=${key}`}`,
     type:        'video.other',
-    canonical:   'https://www.dolphinaipro.com/watch',
   });
 
   // Start it ourselves rather than relying on the autoPlay attribute, which

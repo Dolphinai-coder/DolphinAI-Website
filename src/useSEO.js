@@ -15,7 +15,10 @@ function metaEl(selector, create) {
   return tag;
 }
 
-export default function useSEO({ title, description, image, url, type, canonical }) {
+/* Canonical and og:url are set centrally from the router in App.jsx, so they
+   stay correct on routes whose page never calls this hook. Do not set them
+   here too: the page's effect runs before the router's and would be overwritten. */
+export default function useSEO({ title, description, image, type }) {
   useEffect(() => {
     const prev = {};
 
@@ -34,23 +37,12 @@ export default function useSEO({ title, description, image, url, type, canonical
     set('meta[property="og:title"]',       ['property', 'og:title'],       title);
     set('meta[property="og:description"]', ['property', 'og:description'], description);
     set('meta[property="og:image"]',       ['property', 'og:image'],       image);
-    set('meta[property="og:url"]',         ['property', 'og:url'],         url);
     set('meta[property="og:type"]',        ['property', 'og:type'],        type);
 
     // Twitter / X card.
     set('meta[name="twitter:title"]',       ['name', 'twitter:title'],       title);
     set('meta[name="twitter:description"]', ['name', 'twitter:description'], description);
     set('meta[name="twitter:image"]',       ['name', 'twitter:image'],       image);
-
-    let canonicalTag = null;
-    let prevCanonical = null;
-    if (canonical) {
-      canonicalTag = document.querySelector('link[rel="canonical"]');
-      if (canonicalTag) {
-        prevCanonical = canonicalTag.getAttribute('href');
-        canonicalTag.setAttribute('href', canonical);
-      }
-    }
 
     return () => {
       document.title = DEFAULT_TITLE;
@@ -61,7 +53,6 @@ export default function useSEO({ title, description, image, url, type, canonical
         const tag = document.querySelector(selector);
         if (tag && value != null) tag.setAttribute('content', value);
       }
-      if (canonicalTag && prevCanonical != null) canonicalTag.setAttribute('href', prevCanonical);
     };
-  }, [title, description, image, url, type, canonical]);
+  }, [title, description, image, type]);
 }

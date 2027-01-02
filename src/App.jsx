@@ -1025,6 +1025,44 @@ function HomePage() {
   useSEO sets the title in its own effect, so this waits a tick to read the
   title the visitor actually sees rather than the previous page's.
 */
+const ORIGIN = 'https://www.dolphinaipro.com';
+
+/*
+  Routes that are not their own page. /video serves the same component as
+  /watch, so it must point search engines at /watch rather than compete with
+  it as a duplicate.
+*/
+const CANONICAL_ALIASES = { '/video': '/watch' };
+
+/*
+  index.html carries one hardcoded canonical, and every route is served that
+  same file, so without this every page on the site declared itself a copy of
+  the homepage. Set it from the router instead: this covers all routes, not
+  just the twelve pages that call useSEO. og:url gets the same treatment,
+  for the same reason.
+
+  Query strings are dropped on purpose: /watch?v=demo is the same page as
+  /watch and should not be indexed twice.
+*/
+function useCanonicalURL() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    const path = CANONICAL_ALIASES[pathname] || pathname;
+    const href = ORIGIN + (path === '/' ? '/' : path.replace(/\/+$/, ''));
+
+    let tag = document.querySelector('link[rel="canonical"]');
+    if (!tag) {
+      tag = document.createElement('link');
+      tag.setAttribute('rel', 'canonical');
+      document.head.appendChild(tag);
+    }
+    tag.setAttribute('href', href);
+
+    const og = document.querySelector('meta[property="og:url"]');
+    if (og) og.setAttribute('content', href);
+  }, [pathname]);
+}
+
 function usePageViews() {
   const location = useLocation();
   useEffect(() => {
@@ -1037,6 +1075,7 @@ function usePageViews() {
 
 export default function App() {
   usePageViews();
+  useCanonicalURL();
   return (
     <Routes>
       <Route path="/" element={<HomePage />} />
