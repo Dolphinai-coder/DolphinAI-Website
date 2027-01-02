@@ -117,3 +117,7 @@ posts.forEach(p => {
   const imgs = p.content.filter(b => b.type === 'image').length;
   console.log(`   • ${p.featured ? '⭐ ' : '  '}${p.title}  (${p.content.length} blocks${imgs ? `, ${imgs} images` : ''})`);
 });
+
+// A new article is no use to search engines if nothing lists it, so rebuild
+// the sitemap here rather than leaving it as a step to remember.
+require('./build-sitemap.cjs');

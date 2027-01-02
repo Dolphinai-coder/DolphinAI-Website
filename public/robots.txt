@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dolphinaipro.com/sitemap.xml
+Sitemap: https://www.dolphinaipro.com/sitemap.xml

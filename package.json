@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "create-excel": "node scripts/create-excel.cjs",
-    "update-blog": "node scripts/update-blog.cjs"
+    "update-blog": "node scripts/update-blog.cjs",
+    "build-sitemap": "node scripts/build-sitemap.cjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",
